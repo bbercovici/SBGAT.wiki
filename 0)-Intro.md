@@ -1,6 +1,6 @@
 Welcome to the SBGAT wiki!
 
-This document is meant to help you downloading, compiling and the latest version of SBGAT and its dependencies on your platform. 
+This document is meant to help you downloading, compiling and running SBGAT and its dependencies on your platform. 
 
 The Doxygen documentation of SGBAT can be found here: https://bbercovici.github.io/sbgat-doc/index.html
 
