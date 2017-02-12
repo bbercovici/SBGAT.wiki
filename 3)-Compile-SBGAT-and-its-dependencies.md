@@ -4,10 +4,12 @@ Unless you chose to download the Qt sources, there is no compiling step specific
 # VTK
 Compiling VTK requires exposing Qt to its components.
 ## Mac 
-For the command snippet pasted below to work, we are assuming the following file structure:
+For the command snippet pasted below to work, we are assuming that a VTK folder contains two subdirectory containing the downloaded source files and the yet-to-compile binaries. In other words, you should have a VTK directory containing
 
 `VTK/VTK_source/`
+
 `VTK/VTK_build/`
+
 
 Obviously, the VTK sources should be put in the aforementioned directory. Open a terminal window and cd to the VTK_build directory, where the final VTK binaries will be fetched. You can then copy, paste and execute the following command to create the structure of your VTK build. 
 
