@@ -5,7 +5,7 @@ If you followed the instructions and downloaded Qt from Qt project website, ther
 # VTK
 Compiling VTK requires exposing Qt to its components. At this point, you should have downloaded the VTK sources from the project website. The following paragraphs explains how to obtain the VTK binaries that SBGAT (and other programs using VTK) rely on.
 ## Mac 
-For the command snippet pasted below to work, we are assuming that your home directory contains a VTK directory containing two subdirectories (one for the VTK sources and another one for the binaries, empty as of now) like so:
+For the command snippet pasted below to work, we are assuming that there is a VTK directory containing two subdirectories (one for the VTK sources and another one for the binaries, empty as of now) like so:
 
 ![VTK directory structure. The parent VTK dir can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
 
