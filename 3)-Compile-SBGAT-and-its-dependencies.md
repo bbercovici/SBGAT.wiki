@@ -1,10 +1,11 @@
+
 # Qt
-Unless you chose to download the Qt sources, there is no compiling step specific to QT.
+If you followed the instructions and downloaded the QT components from Qt project website, there is nothing else to do. If you chose to download the Qt source files, then you will have to compile them prior to installing VTK.
 
 # VTK
-Compiling VTK requires exposing Qt to its components.
+Compiling VTK requires exposing Qt to its components. At this point, you should have downloaded the VTK sources from the project website. The following paragraphs explains how to obtain the VTK binaries that SBGAT (and other programs using VTK) rely on.
 ## Mac 
-For the command snippet pasted below to work, we are assuming that a VTK folder contains two subdirectories: one containing the downloaded source files, and another one for the yet-to-compile binaries, like so:
+For the command snippet pasted below to work, we are assuming that a VTK folder contains two subdirectories: one containing the downloaded source files, and another one for the yet-to-come binaries, like so:
 `VTK/VTK_source/`
 
 `VTK/VTK_build/`
