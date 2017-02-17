@@ -13,4 +13,6 @@ As of now, dependencies include
 * The Visualization Toolkit (VTK), an open-source, freely available software system for 3D computer graphics, image processing, and visualization. It consists of a C++ class library and several interpreted interface layers including Tcl/Tk, Java, and Python (http://www.vtk.org/)
 * Qt (/kjuːt/ "cute"), a cross-platform application framework (https://www.qt.io/)
 * Armadillo, a high quality linear algebra library (matrix maths) for the C++ language, aiming towards a good balance between speed and ease of use (http://arma.sourceforge.net/)
+
+The following section provides installation guidelines for VTK and Qt.
    
