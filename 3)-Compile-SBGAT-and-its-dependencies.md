@@ -17,7 +17,7 @@ Obviously, the VTK sources should have been downloaded in the corresponding `VTK
 
 Note that the current Qt version (Qt 5.7) explicitly appears at two locations in the cmake command. You will have to change this version number if a different version of Qt lives on your system.
 
-> It is possible to add a debug flag to the cmake command (-DVTK_DEBUG_LEAKS:BOOL=ON) so as to build VTK debug methods.
+> It is possible to add a debug flag to the cmake command (-DVTK_DEBUG_LEAKS:BOOL=ON) so as to build VTK debug classes.
 
 Nearly all the other build options are as suggested on [the VTK tutorial page](http://www.vtk.org/Wiki/VTK/Configure_and_Build#Qt5..2A).
 
