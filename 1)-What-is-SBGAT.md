@@ -6,7 +6,7 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 * Run science algorithms (such as gravity field generation, synthetic lightcurve generation,...) 
 * Visualize results and export them
 
-SBGAT takes in *.obj shape models restricted to vertex/facets information with standard vertex numbering (CCW indicates outward normal). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alteration are introduced.
+SBGAT takes in *.obj shape models restricted to vertex/facets information with standard vertex numbering (CCW indicates outward normal). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 As of now, dependencies include
 
