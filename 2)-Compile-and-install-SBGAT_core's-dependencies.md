@@ -1,6 +1,17 @@
 This section describes how one can retrieve, compile and install the following dependencies:
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
+## OpenBLAS, LAPACK, SuperLU
+These three libraries can all be compiled from source, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
+
+Extract the tarball and look-up the Install/Build instructions (often times located in a README.txt or INSTALL.txt file). 
+
+Unless specified otherwise, the following commands should be sufficient to build and install the libraries:
+
+`cmake .` or `cmake ..` (out-of-source build)
+`make`
+`sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
+
 
 
 
