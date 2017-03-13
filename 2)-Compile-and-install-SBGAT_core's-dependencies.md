@@ -6,9 +6,13 @@ These three libraries can all be compiled from source, available on their respec
 
 Extract the tarball and look-up the Install/Build instructions (often times located in a README.txt or INSTALL.txt file). 
 
-Unless specified otherwise, the following commands should be sufficient to build and install the libraries:
 
-> Add 'set (CMAKE_POSITION_INDEPENDENT_CODE ON)' to the CMakeLists.txt of OpenBLAS, LAPACK, SuperLU before calling cmake and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
+> Add 
+> 'set (CMAKE_POSITION_INDEPENDENT_CODE ON)' 
+> to the CMakeLists.txt of OpenBLAS, LAPACK, SuperLU before calling cmake and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
+
+
+Unless specified otherwise, the following commands should be sufficient to build and install the libraries:
 
 `cmake .` or `cmake ..` (out-of-source build)
 
