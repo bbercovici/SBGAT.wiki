@@ -8,11 +8,15 @@ Extract the tarball and look-up the Install/Build instructions (often times loca
 
 Unless specified otherwise, the following commands should be sufficient to build and install the libraries:
 
+> Add 'set (CMAKE_POSITION_INDEPENDENT_CODE ON)' to the CMakeLists.txt of OpenBLAS, LAPACK, SuperLU before calling cmake and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
+
 `cmake .` or `cmake ..` (out-of-source build)
 
 `make`
 
 `sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
+
+
 
 
 
