@@ -1,15 +1,26 @@
-The Small Body Geophysical Analysis Tool (SBGAT) relies on QT and VTK to enable easy interaction and analysis on small body shape models.
+The Small Body Geophysical Analysis Tool (SBGAT) is comprised of two building blocks:
 
-The mindset behind SBGAT is to facilitate sequential modification and analysis of small body shape models (that of asteroids, comets, ...) by providing users with an intuitive interface allowing them to 
+* SBGAT_core : backend block housing various computationally-intensive algorithms such as Polyhedron Gravity Model evaluation, Spherical Harmonics estimation,...
+* SBGAT_gui : frontend block relying on QT and VTK to enable easy interaction and analysis on small body shape models.
 
-* Apply geometrical transforms to the shape models
-* Run science algorithms (such as gravity field generation, synthetic lightcurve generation,...) 
-* Visualize results and export them
 
-SBGAT takes in *.obj shape models restricted to vertex/facets information with standard vertex numbering (CCW indicates outward normal). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
+The mindset behind SBGAT is to facilitate sequential modification and analysis of small body shape models (that of asteroids, comets, ...) by providing users with a computationally efficient, user-friendly software allowing them to 
 
-As of now, dependencies include
+* Apply geometrical transforms to small body shape models
+* Run computationally-intensive science algorithms (such as gravity field generation, synthetic lightcurve generation,...) 
+* Visualize, import and export results
 
+SBGAT takes in a variety of input files (such as the classical Wavefront *.obj). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
+
+SBGAT_core and SBGAT_gui require a number of dependencies:
+
+_SBGAT_core_
+* OpenBLAS: OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version
+* Lapack: LAPACK is written in Fortran 90 and provides routines for solving systems of simultaneous linear equations, least-squares solutions of linear systems of equations, eigenvalue problems, and singular value problems.
+* SuperLU: SuperLU is a general purpose library for the direct solution of large, sparse, nonsymmetric systems of linear equations
+* Armadillo : Armadillo is a high quality linear algebra library (matrix maths) for the C++ language, aiming towards a good balance between speed and ease of use 
+
+_SBGAT_gui_
 * The Visualization Toolkit (VTK), an open-source, freely available software system for 3D computer graphics, image processing, and visualization. It consists of a C++ class library and several interpreted interface layers including Tcl/Tk, Java, and Python (http://www.vtk.org/)
 * Qt (/kjuːt/ "cute"), a cross-platform application framework (https://www.qt.io/)
 * Armadillo, a high quality linear algebra library (matrix maths) for the C++ language, aiming towards a good balance between speed and ease of use (http://arma.sourceforge.net/)
