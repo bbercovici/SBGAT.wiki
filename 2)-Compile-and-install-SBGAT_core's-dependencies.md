@@ -2,7 +2,7 @@ This section describes how one can retrieve, compile and install the following d
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
 ## OpenBLAS, LAPACK, SuperLU
-These three libraries can all be compiled from source, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
+These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
 
 Their installation procedure is fairly similar and boils down to the following steps:
 
