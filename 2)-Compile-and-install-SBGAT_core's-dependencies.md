@@ -14,7 +14,7 @@ Their installation procedure is fairly similar and boils down to the following s
 
 > to the CMakeLists.txt of OpenBLAS, LAPACK and SuperLU before calling `cmake` and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
 
-2) Unless specified otherwise in the Install/Build instructions, the following commands should be sufficient to build and install the libraries:
+2) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries:
 
 `cmake .` or `cmake ..` (out-of-source build)
 
