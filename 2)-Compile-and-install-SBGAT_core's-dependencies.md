@@ -8,7 +8,7 @@ Extract the tarball and look-up the Install/Build instructions (often times loca
 
 
 > Add 
-> 'set (CMAKE_POSITION_INDEPENDENT_CODE ON)' 
+'set (CMAKE_POSITION_INDEPENDENT_CODE ON)' 
 > to the CMakeLists.txt of OpenBLAS, LAPACK, SuperLU before calling cmake and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
 
 
