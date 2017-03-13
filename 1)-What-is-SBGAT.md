@@ -15,7 +15,14 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 SBGAT takes in a variety of input files (such as the classical Wavefront *.obj). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
-SBGAT_core and SBGAT_gui require a number of dependencies:
+SBGAT_core and SBGAT_gui require a number of dependencies. They are listed below by categories. 
+
+> If you are only interested in running SBGAT_core without SGBGAT_gui, you only need to install the dependencies listed in the "Miscellaneous" and "SBGAT_core" categories.
+
+**Miscellaneous**
+* The BOOST libraries (http://www.boost.org/)
+* GFortran compiler (Linux systems only?)
+* CMake
 
 **SBGAT_core**
 * OpenBLAS: OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version (www.openblas.net)
