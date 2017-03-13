@@ -18,11 +18,11 @@ SBGAT takes in a variety of input files (such as the classical Wavefront *.obj).
 SBGAT_core and SBGAT_gui require a number of dependencies:
 
 **SBGAT_core**
-* OpenBLAS: OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version
-* Lapack: LAPACK is written in Fortran 90 and provides routines for solving systems of simultaneous linear equations, least-squares solutions of linear systems of equations, eigenvalue problems, and singular value problems.
-* SuperLU: SuperLU is a general purpose library for the direct solution of large, sparse, nonsymmetric systems of linear equations
+* OpenBLAS: OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version (www.openblas.net)
+* LAPACK: LAPACK is written in Fortran 90 and provides routines for solving systems of simultaneous linear equations, least-squares solutions of linear systems of equations, eigenvalue problems, and singular value problems (http://www.netlib.org/lapack/)
+* SuperLU: SuperLU is a general purpose library for the direct solution of large, sparse, nonsymmetric systems of linear equations (http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
 * Armadillo, a high quality linear algebra library (matrix maths) for the C++ language, aiming towards a good balance between speed and ease of use (http://arma.sourceforge.net/)
-* Open Asset Import Library (short name: Assimp). A portable Open Source library to import various well-known 3D model formats in a uniform manner.
+* Open Asset Import Library (short name: Assimp). A portable Open Source library to import various well-known 3D model formats in a uniform manner (http://www.assimp.org/)
 
 **SBGAT_gui**
 * The Visualization Toolkit (VTK), an open-source, freely available software system for 3D computer graphics, image processing, and visualization. It consists of a C++ class library and several interpreted interface layers including Tcl/Tk, Java, and Python (http://www.vtk.org/)
