@@ -12,7 +12,7 @@ Their installation procedure is fairly similar and boils down to the following s
 
 `set (CMAKE_POSITION_INDEPENDENT_CODE ON)`
 
-to the `CMakeLists.txt` of the library (OpenBLAS, LAPACK or SuperLU) before calling `cmake` and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
+to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...) before calling `cmake` and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
 
 3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries:
 
