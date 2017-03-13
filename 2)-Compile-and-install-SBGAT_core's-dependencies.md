@@ -6,13 +6,13 @@ These three libraries can all be compiled from source, available on their respec
 
 Their installation procedure is fairly similar and boils down to the following steps:
 
-1) Extract the tarball. The extracted archive contains the library sources along with the Install/Build instructions (often times located in a README.txt or INSTALL.txt file) and a CMakeLists.txt file. 
+1) Extract the tarball. The extracted archive contains the library sources along with the Install/Build instructions (often times located in a `README.txt` or `INSTALL.txt` file) and a `CMakeLists.txt` file. 
 
 2) Add 
 
 `set (CMAKE_POSITION_INDEPENDENT_CODE ON)`
 
-to the CMakeLists.txt of OpenBLAS, LAPACK and SuperLU before calling `cmake` and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
+to the `CMakeLists.txt` of the library (OpenBLAS, LAPACK or SuperLU) before calling `cmake` and compiling. Otherwise errors may arise when compiling or when linking with Armadillo
 
 3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries:
 
