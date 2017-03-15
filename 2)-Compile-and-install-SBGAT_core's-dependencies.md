@@ -1,6 +1,9 @@
 This section describes how one can retrieve, compile and install the following dependencies:
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
+
+> macOSX can skip the installation of OpenBlas and Lapack as Armadillo will rely on the Accelerate framework by default
+
 ## OpenBLAS, LAPACK, SuperLU
 These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
 
