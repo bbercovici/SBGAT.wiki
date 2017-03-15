@@ -15,7 +15,7 @@ As of know, SBGAT's code is under heavy refactoring and development. For this re
 
 If this phase is successful, the SBGAT directory structure should look like this:
 <pre>
-`-SBGAT/
+-SBGAT/
    -- build/
    -- README.md
    -- resources/
@@ -24,6 +24,6 @@ If this phase is successful, the SBGAT directory structure should look like this
       --- include/
       --- source/
       --- CMakeLists.txt
-`
+
 </pre>
 
