@@ -53,7 +53,9 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 MacOSX users can install Homebrew to gain access to an easy-to-use package manager. Homebrew can be installed 
 by running the following command in the terminal:
 
+<pre>
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+</pre>
 
 ## Cmake 
 
@@ -70,6 +72,7 @@ brew install cmake
 > `brew update` should be run occasionally
 
 or if you are using Ubuntu
+
 `sudo apt-get install cmake`
 
 to install it
@@ -82,4 +85,6 @@ brew install boost
 </pre>
 
 or if you are using Ubuntu
+
+
 `sudo apt-get install libboost-all-dev`
