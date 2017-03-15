@@ -2,6 +2,8 @@ This section describes how one can retrieve, compile and install the following d
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
 
+Some information is also provided on Cmake, Boost and Homebrew.
+
 > **Note to macOSX users: there is no need to retrieve and install OpenBlas and Lapack as Armadillo will rely on the Accelerate framework by default**
 
 ## OpenBLAS, LAPACK, SuperLU
@@ -46,4 +48,38 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 `sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
  
 
+## Homebrew (MacOSX users only)
 
+MacOSX users can install Homebrew to gain access to an easy-to-use package manager. Homebrew can be installed 
+by running the following command in the terminal:
+
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+## Cmake 
+
+CMake can either be compiled from https://cmake.org/download/ and compiling the latest source.
+If you prefer to use your favorite package manager (like Homebrew on `MacOSX` and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake and that a CMakeLists.txt file will have to be slightly updated to reflect the CMake version installed on your system.
+
+To install CMake, either do
+
+<pre>
+brew update 
+brew install cmake
+</pre>
+
+> `brew update` should be run occasionally
+
+or if you are using Ubuntu
+`sudo apt-get install cmake`
+
+to install it
+
+## Boost Libraries
+
+To install the Boost libraries, either do
+<pre>
+brew install boost
+</pre>
+
+or if you are using Ubuntu
+`sudo apt-get install libboost-all-dev`
