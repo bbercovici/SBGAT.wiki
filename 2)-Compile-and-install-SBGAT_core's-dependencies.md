@@ -2,7 +2,9 @@ This section describes how one can retrieve, compile and install the following d
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
 
-Some information is also provided on Cmake, Boost and Homebrew.
+Some information is also provided on Cmake, Boost and Homebrew, which are common features that may already be present on your system.
+
+Finally, macOSX users should take a look at the `clang-omp` paragraph.
 
 > **Note to macOSX users: there is no need to retrieve and install OpenBlas and Lapack as Armadillo will rely on the Accelerate framework by default**
 
@@ -60,7 +62,7 @@ by running the following command in the terminal:
 ## Cmake 
 
 CMake can either be compiled from https://cmake.org/download/ and compiling the latest source.
-If you prefer to use your favorite package manager (like Homebrew on `MacOSX` and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake and that a CMakeLists.txt file will have to be slightly updated to reflect the CMake version installed on your system.
+If you prefer to use your favorite package manager (like Homebrew on `MacOSX` and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake and that a `CMakeLists.txt` file will have to be slightly updated to reflect the CMake version installed on your system.
 
 To install CMake, either do
 
@@ -88,3 +90,12 @@ or if you are using Ubuntu
 
 
 `sudo apt-get install libboost-all-dev`
+
+## clang-omp
+
+Apple's compiler Clang does not come with OpenMP support by default. A way around is provided by Homebrew and the 
+`clang-omp` formula. This provides an alternative Clang version with OpenMP support enabled. Simply run
+
+`brew install clang-omp`
+
+to retrieve it. 
