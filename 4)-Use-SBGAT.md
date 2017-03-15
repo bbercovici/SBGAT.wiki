@@ -19,3 +19,15 @@ int main( int argc, char** argv ) {
 	return 0;
 }
 </pre>
+
+Obviously 'KW4alpha.obj' should be located in the corresponding folder. A handful of default densities are defined in include/densities.hpp, but nothing prevents the user from adding more definitions.
+
+`cd` to SBGAT_core/build/ and run
+
+`make`
+
+If the compilation completes without error, you are ready to run `SBGAT_core`.
+
+### Compiling SBGAT_core
+Run
+`./SBGAT_core` from inside SBGAT_core/build/
