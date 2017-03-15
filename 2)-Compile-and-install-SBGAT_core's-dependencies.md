@@ -93,7 +93,7 @@ or if you are using Ubuntu
 
 ## clang-omp
 
-Apple's compiler Clang does not come with OpenMP support by default. A way around is provided by Homebrew and the 
+By default, Apple's Clang does not come with OpenMP support. A way around is provided by Homebrew and the 
 `clang-omp` formula. This provides an alternative Clang version with OpenMP support enabled. Simply run
 
 `brew install clang-omp`
