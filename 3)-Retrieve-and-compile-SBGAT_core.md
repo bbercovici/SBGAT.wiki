@@ -15,15 +15,15 @@ As of know, SBGAT's code is under heavy refactoring and development. For this re
 
 If this phase is successful, the SBGAT directory structure should look like this:
 <pre>
-`-SBGAT
--- build/
--- README.md
--- resources/
--- SBGAT_core/
---- build/
---- include/
---- source/
---- CMakeLists.txt
+`-SBGAT/
+   -- build/
+   -- README.md
+   -- resources/
+   -- SBGAT_core/
+      --- build/
+      --- include/
+      --- source/
+      --- CMakeLists.txt
 `
 </pre>
 
