@@ -35,6 +35,15 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 `sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
  
+## Assimp
+1) Download the latest Assimp files from http://assimp.sourceforge.net/main_downloads.html and extract them
+2) Move to the directory where the archive was extracted and run
 
+`cmake .`
+
+`make`
+
+`sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
+ 
 
 
