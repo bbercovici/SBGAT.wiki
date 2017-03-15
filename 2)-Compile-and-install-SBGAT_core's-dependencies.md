@@ -2,7 +2,7 @@ This section describes how one can retrieve, compile and install the following d
 
 OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
 
-Some information is also provided on Cmake, Boost and Homebrew, which are common features that may already be present on your system.
+Some information is also provided on how to get Cmake, Boost and Homebrew, which are common features that may already be present on your system.
 
 Finally, macOSX users should take a look at the `clang-omp` paragraph.
 
