@@ -28,6 +28,6 @@ Obviously 'KW4alpha.obj' should be located in the corresponding folder. A handfu
 
 If the compilation completes without error, you are ready to run `SBGAT_core`.
 
-### Compiling SBGAT_core
+### Running SBGAT_core
 Run
 `./SBGAT_core` from inside SBGAT_core/build/
