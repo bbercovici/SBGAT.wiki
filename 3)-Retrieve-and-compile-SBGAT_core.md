@@ -25,8 +25,3 @@ If this phase is successful, the SBGAT directory structure should look like this
       --- CMakeLists.txt
 
 </pre>
-
-### Compiling SBGAT_core
-`cd` to SBGAT_core. 
-
-> If `SBGAT_core/build/` does not exist, create it using `mkdir`
