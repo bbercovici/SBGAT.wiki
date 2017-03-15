@@ -2,6 +2,7 @@
 `cd` to SBGAT_core. 
 
 > If `SBGAT_core/build/` does not exist, create it using `mkdir`
+> If running `cmake --version` returns a CMake version that is not 3.7.2, you will have to edit line 11 `CMakeLists.txt` with the version of CMake that you are running
 
 `source/main.cpp` contain a test scenario where a Polyhedron Gravity Model code is used to compute the surface acceleration in each facet of the shape model of KW4 Alpha
 
