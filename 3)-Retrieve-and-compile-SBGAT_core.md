@@ -9,8 +9,8 @@ This will effectively download the entirety of the SBGAT GitHub repo and create 
 ### Switching branches
 As of now, SBGAT's code is under heavy refactoring and development. For this reason, you will have to switch branches from `master` to `refactoring` to get access to SBGAT_core. This can be achieved by running the following commands within the SBGAT folder.
 <pre>
-`git checkout -b refactoring`
-`git pull origin refactoring`
+git checkout -b refactoring
+git pull origin refactoring
 </pre>
 If this phase is successful, the SBGAT directory structure should look like this:
 <pre>
