@@ -26,7 +26,7 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 `sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
 
 ## Armadillo
-1) Download the latest Armadillo from http://arma.sourceforge.net/download.html and extract it
+1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
 2) Move to the directory where the archive was extracted and run
 
 `cmake .`
