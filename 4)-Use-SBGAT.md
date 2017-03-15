@@ -7,7 +7,7 @@
 `CMakeLists.txt` with the version of CMake that you are running
 
 
-`source/main.cpp` contain a test scenario where a Polyhedron Gravity Model code is used to compute the surface acceleration in each facet of the shape model of KW4 Alpha
+`source/main.cpp` contain a test scenario where a Polyhedron Gravity Model code is used to compute the surface acceleration in each facet of the shape model of KW4 Alpha. This file is reproduced below for reference.
 
 `SBGAT_core/source/main.cpp`:
 <pre>
