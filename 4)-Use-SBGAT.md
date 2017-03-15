@@ -5,7 +5,7 @@
 
 `source/main.cpp` contain a test scenario where a Polyhedron Gravity Model code is used to compute the surface acceleration in each facet of the shape model of KW4 Alpha
 
-`SBGAT_core/source/main.cpp`
+`SBGAT_core/source/main.cpp`:
 <pre>
 int main( int argc, char** argv ) {
 
