@@ -49,12 +49,23 @@ or if you are using Ubuntu
 
 ## clang-omp
 
-By default, Apple's Clang does not come with OpenMP support. A way around is provided by Homebrew and the 
-`clang-omp` formula. This provides an alternative Clang version with OpenMP support enabled. Simply run
+By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists building the GCC compiler from source.
 
-`brew install clang-omp`
+> Be aware that this process may take up to an hour
 
-to retrieve it. 
+First, check if you have already installed GCC from Homebrew by typing
+
+` brew ls --versions gcc`
+
+If this command returns a non-empty output, do
+
+> brew reinstall gcc --without-multilib
+
+otherwise,
+
+> brew install gcc --without-multilib
+
+The CMakeLists.txt file provided in SBGAT's source code will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
 ## OpenBLAS, LAPACK, SuperLU
 These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
