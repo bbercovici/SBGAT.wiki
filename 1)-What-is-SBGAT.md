@@ -23,9 +23,10 @@ SBGAT_core and SBGAT_gui require a number of dependencies. They are listed below
 
 **Miscellaneous**
 * **BOOST** libraries (http://www.boost.org/)
-* **GFortran compiler** (Linux only)
 * **CMake 3.X.X** at minimum
 * **Git**
+* **GFortran compiler** (Linux only)
+* **Homebrew** (Mac only)
 
 **SBGAT_core**
 * **OpenBLAS**: OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version (www.openblas.net)
