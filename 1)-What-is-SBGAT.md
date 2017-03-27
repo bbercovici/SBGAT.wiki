@@ -23,8 +23,8 @@ SBGAT_core and SBGAT_gui require a number of dependencies. They are listed below
 
 **Miscellaneous**
 * The BOOST libraries (http://www.boost.org/)
-* GFortran compiler (Linux systems only?)
-* CMake 3.7.2 (can be edited in the SBGAT CMakeLists.txt)
+* GFortran compiler (Linux only)
+* CMake 3.X.X at minimum
 * Git
 
 **SBGAT_core**
