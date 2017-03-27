@@ -14,7 +14,7 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 If wanted, SBGAT_core can be used without its GUI counterpart.
 
 ## Inputs
-SBGAT takes in a variety of input files (such as the classical Wavefront *.obj). There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
+SBGAT will be able to take a variety of input files. As of today, only Wavefront OBJ files are supported. There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
 SBGAT_core and SBGAT_gui require a number of dependencies. They are listed below by categories. 
