@@ -4,7 +4,7 @@ OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
 
 Some information is also provided on how to get Cmake, Boost and Homebrew, which are common features that may already be present on your system.
 
-Finally, macOSX users should take a look at the `clang-omp` paragraph.
+Finally, macOSX users should take a look at the 'Build GCC from source' paragraph.
 
 > **Note to macOSX users: there is no need to retrieve and install OpenBlas and Lapack as Armadillo will rely on the Accelerate framework by default**
 
@@ -47,9 +47,9 @@ or if you are using Ubuntu
 
 `sudo apt-get install libboost-all-dev`
 
-## clang-omp
+## Build GCC from source
 
-By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists building the GCC compiler from source.
+By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in building the GCC compiler from source.
 
 > Be aware that this process may take up to an hour
 
@@ -64,6 +64,8 @@ If this command returns a non-empty output, do
 otherwise,
 
 > brew install gcc --without-multilib
+
+Any of those two commands will download the GCC sources from Homebrew (6.3.0_1 as of 03/27/17) and compile them.
 
 The CMakeLists.txt file provided in SBGAT's source code will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
