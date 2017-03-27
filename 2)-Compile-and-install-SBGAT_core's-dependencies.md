@@ -59,11 +59,11 @@ First, check if you have already installed GCC from Homebrew by typing
 
 If this command returns a non-empty output, do
 
-> brew reinstall gcc --without-multilib
+`brew reinstall gcc --without-multilib`
 
 otherwise,
 
-> brew install gcc --without-multilib
+`brew install gcc --without-multilib`
 
 Any of those two commands will download the GCC sources from Homebrew (6.3.0_1 as of 03/27/17) and compile them.
 
