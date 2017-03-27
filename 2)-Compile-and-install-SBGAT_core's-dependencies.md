@@ -19,8 +19,8 @@ by running the following command in the terminal:
 
 ## Cmake 
 
-CMake can either be compiled from https://cmake.org/download/ after downloading compiling the latest source files.
-If you prefer to use your favorite package manager (like Homebrew on `MacOSX` and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake and that a `CMakeLists.txt` file will have to be slightly updated to reflect the CMake version installed on your system. Specific information on how to do that is provided later in this guide.
+CMake can either be obtained from https://cmake.org/download/, after downloading and compiling the latest source files.
+If you prefer to use your favorite package manager (like Homebrew on MacOSX and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake.
 
 To install CMake, either do
 
