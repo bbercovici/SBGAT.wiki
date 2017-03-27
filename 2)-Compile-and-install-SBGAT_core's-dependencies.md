@@ -34,9 +34,7 @@ brew install cmake
 or if you are using Ubuntu
 
 `sudo apt-get install cmake`
-
-to install it
-
+> Note that the version of CMake installed by either Homebrew or apt-get may not be latest 
 ## Boost Libraries
 
 To install the Boost libraries, either do
