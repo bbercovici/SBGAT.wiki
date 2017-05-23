@@ -1,6 +1,6 @@
 This section describes how one can retrieve, compile and install the following dependencies:
 
-OpenBLAS, LAPACK, SuperLU, Armadillo and Assimp.
+**OpenBLAS** + **LAPACK**, **SuperLU**, **Armadillo** and **Assimp**.
 
 Some information is also provided on how to get Cmake, Boost and Homebrew, which are common features that may already be present on your system.
 
