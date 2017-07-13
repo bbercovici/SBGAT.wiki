@@ -13,9 +13,9 @@ For the command snippet pasted below to work, we are assuming that there is a VT
 
 Obviously, the VTK sources should have been downloaded in the corresponding `VTK_source` directory. Open a terminal window and cd to the empty `VTK_release_build` directory, where the VTK binaries will be generated. You can then copy, paste and execute the following command to create the structure of your VTK build. 
 
-`cmake  ../VTK_source/ -G "Unix Makefiles" -DCMAKE_PREFIX_PATH:PATH=/Users/bbercovici/Qt/5.7/clang_64/ -DVTK_USE_QVTK:BOOL=ON -DCMAKE_INSTALL_PREFIX=/usr/local -DVTK_USE_GUISUPPORT:BOOL=ON -DQT_QMAKE_EXECUTABLE:PATH=~/Qt/5.7/clang_64/bin/qmake -DVTK_Group_Qt:BOOL=ON -DVTK_QT_VERSION:STRING=5 -DModule_vtkIOExportOpenGL2:BOOL=ON -DVTK_USE_CXX11_FEATURES:BOOL=ON`
+`cmake  ../VTK_source/ -G "Unix Makefiles" -DCMAKE_PREFIX_PATH:PATH=/Users/bbercovici/Qt/5.9/clang_64/ -DVTK_USE_QVTK:BOOL=ON -DCMAKE_INSTALL_PREFIX=/usr/local -DVTK_USE_GUISUPPORT:BOOL=ON -DQT_QMAKE_EXECUTABLE:PATH=~/Qt/5.9/clang_64/bin/qmake -DVTK_Group_Qt:BOOL=ON -DVTK_QT_VERSION:STRING=5 -DModule_vtkIOExportOpenGL2:BOOL=ON -DVTK_USE_CXX11_FEATURES:BOOL=ON`
 
-Note that the current Qt version (Qt 5.7) explicitly appears at two locations in the cmake command. You will have to change this version number if a different version of Qt lives on your system.
+Note that the current Qt version (Qt 5.9) explicitly appears at two locations in the cmake command. You will have to change this version number if a different version of Qt lives on your system.
 
 > It is possible to add a debug flag to the cmake command (-DVTK_DEBUG_LEAKS:BOOL=ON) so as to build VTK debug classes.
 
