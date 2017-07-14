@@ -102,8 +102,8 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 # SbgatGui
 
 # Qt
-
-[Follow the installation procedure on Qt website to download the latest version of Qt](https://www.qt.io/download-open-source/)
+Getting Qt is pretty straightforward using the official online installer.
+[Follow the installation procedure on Qt website to download and install the latest version of Qt](https://www.qt.io/download-open-source/)
 
 # VTK
 
