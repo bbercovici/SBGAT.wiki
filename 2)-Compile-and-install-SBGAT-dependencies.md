@@ -24,7 +24,7 @@ by running the following command in the terminal:
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 </pre>
 
-## Cmake 
+## CMake 
 
 CMake can either be obtained from https://cmake.org/download/, after downloading and compiling the latest source files.
 If you prefer to use your favorite package manager (like Homebrew on MacOSX and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake.
@@ -76,7 +76,7 @@ Any of those two commands will download the GCC sources from Homebrew (`gcc 6.3.
 
 The `CMakeLists.txt` file provided in SBGAT's source code will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
-## OpenBLAS, LAPACK, SuperLU
+## OpenBLAS, LAPACK, SuperLU (Non-Mac users only)
 These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
 
 Their installation procedure is fairly similar and boils down to the following steps:
