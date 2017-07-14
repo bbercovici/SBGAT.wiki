@@ -1,4 +1,4 @@
-# Miscellaneous
+# Common
 ## RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
