@@ -96,6 +96,6 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 `make`
 
-`sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
+`sudo make install`
  
 # SbgatGui
