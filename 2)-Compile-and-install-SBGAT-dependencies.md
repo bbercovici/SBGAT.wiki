@@ -33,14 +33,12 @@ or if you are using Ubuntu
 > Note that the version of CMake installed by either Homebrew or apt-get may not be latest 
 ## Boost Libraries
 
-To install the Boost libraries, either do
+### Mac
 <pre>
 brew install boost
 </pre>
 
-or if you are using Ubuntu
-
-
+### Linux
 `sudo apt-get install libboost-all-dev`
 # SbgatCore
 
