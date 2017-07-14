@@ -39,7 +39,9 @@ brew install boost
 </pre>
 
 ### Linux
+<pre>
 `sudo apt-get install libboost-all-dev`
+</pre>
 # SbgatCore
 
 
