@@ -108,9 +108,9 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 # VTK
 
 ## Download VTK Sources
-[Download the latest VTK release from the VTK project website ](http://www.vtk.org/download/). 
+[The latest VTK release can be found on the VTK project website ](http://www.vtk.org/download/). 
 
-Create a VTK directory in which you will save the downloaded sources, like so. Create an empty `VTK_build` directory alongside `VTK_source`
+Create a VTK directory in which you will save the downloaded sources, like so. Create an empty `VTK_release_build` directory alongside `VTK_source`. Compilation will take place in the former.
 
 ![VTK directory structure. The parent VTK directory can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
 
