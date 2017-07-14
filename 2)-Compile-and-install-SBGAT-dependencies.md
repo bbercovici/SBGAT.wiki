@@ -48,7 +48,6 @@ or if you are using Ubuntu
 
 By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
 
-> **Be aware that this process may take up to an hour**
 
 First, check if you have already installed GCC from Homebrew by typing
 
@@ -63,6 +62,8 @@ otherwise,
 `brew install gcc --without-multilib`
 
 Any of those two commands will download the GCC sources from Homebrew (`gcc 6.3.0_1` as of 03/27/17) and compile them.
+
+> **Be aware that this process may take up to an hour**
 
 The `CMakeLists.txt` file provided in SBGAT's source code will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
