@@ -5,16 +5,6 @@
 
 # SbgatCore
 
-This section describes how one can retrieve, compile and install the following dependencies:
-
-**OpenBLAS**, **LAPACK**, **SuperLU**, **Armadillo** and **Assimp**.
-
-Some information is also provided on how to get Cmake, Boost and Homebrew, which are common features that may already be present on your system.
-
-Finally, macOSX users should take a look at the 'Build GCC from source' paragraph.
-
-> **Note to macOSX users: there is no need to retrieve and install OpenBlas and Lapack as Armadillo will rely on the Accelerate framework by default**
-
 ## Homebrew (MacOSX users only)
 
 MacOSX users can install Homebrew to gain access to an easy-to-use package manager. Homebrew can be installed 
@@ -99,16 +89,6 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 ## Armadillo
 1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
-2) Move to the directory where the archive was extracted and run
-
-`cmake .`
-
-`make`
-
-`sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
- 
-## Assimp
-1) Download the latest Assimp files from http://assimp.sourceforge.net/main_downloads.html and extract them
 2) Move to the directory where the archive was extracted and run
 
 `cmake .`
