@@ -1,3 +1,5 @@
+# SbgatCore
+
 This section describes how one can retrieve, compile and install the following dependencies:
 
 **OpenBLAS**, **LAPACK**, **SuperLU**, **Armadillo** and **Assimp**.
@@ -110,4 +112,4 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 `sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
  
-
+# SbgatGui
