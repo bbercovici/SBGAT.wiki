@@ -22,9 +22,9 @@ SbgatCore and SbgatGui require a number of dependencies. They are listed below b
 > If you are only interested in running SbgatCore without SbgatGui, you only need to install the dependencies listed in the "Miscellaneous" and "SbgatCore" categories.
 
 **Miscellaneous**
+* **RigidBodyKinematics** , a C++ library implementing useful rigid-body kinematics routines
 * **BOOST** libraries (http://www.boost.org/)
 * **CMake 3.X.X** at minimum
-* **Git**
 * **GFortran compiler** (Linux only)
 * **Homebrew** (Mac only)
 
