@@ -1,3 +1,8 @@
+# Miscellaneous
+## RigidBodyKinematics 
+
+[A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
+
 # SbgatCore
 
 This section describes how one can retrieve, compile and install the following dependencies:
