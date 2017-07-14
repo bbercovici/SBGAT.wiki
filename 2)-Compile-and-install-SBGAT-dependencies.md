@@ -102,18 +102,23 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 # SbgatGui
 
 # Qt
-If you followed the instructions and downloaded Qt from Qt project website, there is nothing else to do. If you chose to download the Qt source files, then you will have to compile them prior to installing VTK.
+
+[Follow the installation procedure on Qt website to download the latest version of Qt](https://www.qt.io/download-open-source/)
 
 # VTK
-Compiling VTK requires exposing Qt to its components. At this point, you should have downloaded the VTK sources from the project website. The following paragraphs explains how to obtain the VTK binaries that SBGAT (and other programs using VTK) rely on.
-## Mac 
-For the command snippet pasted below to work, we are assuming that there is a VTK directory containing two subdirectories (one for the VTK sources and another one for the binaries, empty as of now) like so:
 
-![VTK directory structure. The parent VTK dir can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
+## Download VTK Sources
+[Download the latest VTK release from the VTK project website ](http://www.vtk.org/download/). 
 
+Create a VTK directory in which you will save the downloaded sources, like so. Create an empty `VTK_build` directory alongside `VTK_source`
 
+![VTK directory structure. The parent VTK directory can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
 
-Obviously, the VTK sources should have been downloaded in the corresponding `VTK_source` directory. Open a terminal window and cd to the empty `VTK_release_build` directory, where the VTK binaries will be generated. You can then copy, paste and execute the following command to create the structure of your VTK build. 
+## Build VTK
+
+### Mac 
+
+`cd` to `VTK_build` and enter the following sequence in your terminal.
 
 `cmake  ../VTK_source/ -G "Unix Makefiles" -DCMAKE_PREFIX_PATH:PATH=/Users/bbercovici/Qt/5.9.1/clang_64/ -DVTK_USE_QVTK:BOOL=ON -DCMAKE_INSTALL_PREFIX=/usr/local -DVTK_USE_GUISUPPORT:BOOL=ON -DQT_QMAKE_EXECUTABLE:PATH=~/Qt/5.9.1/clang_64/bin/qmake -DVTK_Group_Qt:BOOL=ON -DVTK_QT_VERSION:STRING=5 -DModule_vtkIOExportOpenGL2:BOOL=ON -DVTK_USE_CXX11_FEATURES:BOOL=ON`
 
