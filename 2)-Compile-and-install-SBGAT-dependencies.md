@@ -65,7 +65,7 @@ Any of those two commands will download the GCC sources from Homebrew (`gcc 6.3.
 
 > **Be aware that this process may take up to an hour**
 
-The `CMakeLists.txt` file provided in SBGAT's source code will attempt to reset the compiler from Clang to the freshly compiled GCC.
+The `CMakeLists.txt` file provided in SbgatCore directories will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
 ## OpenBLAS, LAPACK, SuperLU (Non-Mac users only)
 These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
