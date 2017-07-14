@@ -1,9 +1,8 @@
-# Common
+# Miscellaneous
 ## RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
 
-# SbgatCore
 
 ## Homebrew (MacOSX users only)
 
@@ -43,6 +42,8 @@ or if you are using Ubuntu
 
 
 `sudo apt-get install libboost-all-dev`
+# SbgatCore
+
 
 ## Build GCC from source
 
