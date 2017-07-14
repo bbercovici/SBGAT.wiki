@@ -10,7 +10,7 @@ MacOSX users can install Homebrew to gain access to an easy-to-use package manag
 by running the following command in the terminal:
 
 <pre>
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 </pre>
 
 ## CMake 
@@ -40,7 +40,7 @@ brew install boost
 
 ### Linux
 <pre>
-`sudo apt-get install libboost-all-dev`
+sudo apt-get install libboost-all-dev
 </pre>
 # SbgatCore
 
