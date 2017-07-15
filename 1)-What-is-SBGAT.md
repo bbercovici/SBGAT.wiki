@@ -11,13 +11,13 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 * Run computationally-intensive science algorithms (such as gravity field generation, synthetic lightcurve generation,...) 
 * Visualize, import and export results
 
-SbgatCore can be used without its GUI counterpart.
+**SbgatCore** can be used without its GUI counterpart.
 
 ## Inputs
 SBGAT will be able to take a variety of input files. As of today, only Wavefront OBJ files are supported. There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
-SbgatCore and SbgatGui require a number of dependencies. They are listed below by categories. 
+**SbgatCore** and **SbgatGui** require a number of dependencies. They are listed below by categories. 
 
 > If you are only interested in running SbgatCore without SbgatGui, you only need to install the dependencies listed in the "Miscellaneous" and "SbgatCore" categories.
 
