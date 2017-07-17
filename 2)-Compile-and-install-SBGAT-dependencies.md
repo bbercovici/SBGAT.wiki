@@ -1,4 +1,4 @@
-# Miscellaneous
+# Miscellaneous dependencies
 ## RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
@@ -43,7 +43,7 @@ brew install boost
 <pre>
 sudo apt-get install libboost-all-dev
 </pre>
-# SbgatCore
+# SbgatCore dependencies
 
 
 ## Build GCC from source
@@ -100,7 +100,7 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 `sudo make install`
  
-# SbgatGui
+# SbgatGui dependencies
 
 # Qt
 Getting Qt is pretty straightforward using the official online installer.
