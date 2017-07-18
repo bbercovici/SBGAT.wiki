@@ -25,8 +25,19 @@ make install
 ## Compiling and running **SbgatGUI**
 1. For Mac users, ensure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the `CMakeLists.txt` file of in `SbgatGui/`:
 <pre>
-# Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
+# Path to OMP-Friendly GCC Compiler (will only be used on Mac OS systems)
 set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
+
+# Path to VTK build directory
+set (VTK_BUILD_DIR ~/VTK/VTK_release_build/)
+
+# Path to Qt5 cmake config file (author's mac configuration)
+set (QT_CMAKE_CONFIG_MAC "~/Qt/5.9.1/clang_64/lib/cmake")
+
+# Path to Qt5 cmake config file (author's ubuntu configuration)
+set (QT_CMAKE_CONFIG_LINUX "~/Qt5.7.1/5.7/gcc_64/lib/cmake/")
+
+
 </pre>
 2. While in `SbgatGui/`, `cd` to the empty `build` directory  
 3. Type
