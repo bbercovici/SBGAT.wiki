@@ -118,8 +118,7 @@ Create a VTK directory in which you will save the downloaded sources, like so. C
 ## Build VTK
 
 ### Mac 
-
-`cd` to `VTK_build` and enter the following sequence in your terminal.
+1.`cd` to `VTK_build` and enter the following sequence in your terminal.
 
 <pre>
 cmake  ../VTK_source/ -G "Unix Makefiles" -DCMAKE_PREFIX_PATH:PATH=/Users/bbercovici/Qt/5.9.1/clang_64/ -DVTK_USE_QVTK:BOOL=ON -DCMAKE_INSTALL_PREFIX=/usr/local -DVTK_USE_GUISUPPORT:BOOL=ON -DQT_QMAKE_EXECUTABLE:PATH=~/Qt/5.9.1/clang_64/bin/qmake -DVTK_Group_Qt:BOOL=ON -DVTK_QT_VERSION:STRING=5 -DModule_vtkIOExportOpenGL2:BOOL=ON -DVTK_USE_CXX11_FEATURES:BOOL=ON
@@ -130,9 +129,11 @@ Note that the current Qt version (Qt 5.9.1) explicitly appears at two locations 
 
 Nearly all the other build options are as suggested on [the VTK tutorial page](http://www.vtk.org/Wiki/VTK/Configure_and_Build#Qt5..2A).
 
-If the cmake call exits with no error, VTK can then be compiled with
+2. If the cmake call exits with no error, VTK can then be compiled with
 
-`make -jN`
+<pre>
+make -jN
+</pre>
 
 where 'N' should be the number of cores on your computer (setting N > 1 would put more threads on the compiling job, thus reducing its duration).
 Note that compiling VTK can take between 30 minutes and an hour. If the compiler succeeds, you should now be able to use VTK in your programs.
