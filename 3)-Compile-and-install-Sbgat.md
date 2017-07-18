@@ -20,3 +20,20 @@ make
 make install
 </pre>
 4. The compilation and installation of the library should proceed without error. You can now explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
+
+## Compiling and running **SbgatGUI**
+1. For Mac users, ensure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file of SBGAT:
+<pre>
+# Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
+set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
+</pre>
+2. In the `SbgatGui` directory, `cd` to the empty `build` directory  
+3. Type
+<pre>
+make
+</pre>
+4. The compilation of the program should proceed without error. The launch command simply is 
+<pre>
+./SbgatGui
+</pre>
+
