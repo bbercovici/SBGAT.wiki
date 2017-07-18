@@ -4,7 +4,7 @@
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
 
 
-## Homebrew (MacOSX users only)
+## Homebrew (Mac users only)
 
 MacOSX users can install Homebrew to gain access to an easy-to-use package manager. Homebrew can be installed 
 by running the following command in the terminal:
