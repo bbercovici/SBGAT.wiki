@@ -34,12 +34,12 @@ sudo apt-get install cmake
 > Note that the version of CMake installed by either Homebrew or apt-get may not be latest 
 ## Boost Libraries
 
-### Mac
+### Mac users
 <pre>
 brew install boost
 </pre>
 
-### Linux (Ubuntu)
+### Linux (Ubuntu) users
 <pre>
 sudo apt-get install libboost-all-dev
 </pre>
