@@ -5,7 +5,7 @@ Open a terminal window and `cd` to the folder where you would like the libraries
 `git clone https://github.com/bbercovici/SBGAT.git`
 </pre>
 
-This will effectively download the entirety of the SBGAT GitHub repo and create a folder named "SBGAT".
+This will effectively download the entirety of the SBGAT GitHub repo and create a `SBGAT/` directory.
 
 ## Compiling and installing **SbgatCore**
 1. For Mac users, ensure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file in `SbgatCore/`:
