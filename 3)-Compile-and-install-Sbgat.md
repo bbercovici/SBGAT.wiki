@@ -1,8 +1,15 @@
-At this time, the dependencies required by **SbgatCore** should all be installed on your system. 
+At this time, the dependencies required by **SbgatCore** and **SbgatGui** should all be installed on your system. 
 
-Open a terminal window and `cd` to the folder where you would like SBGAT_core to be downloaded. Once you are there, clone the SBGAT directory by running
+Open a terminal window and `cd` to the folder where you would like the libraries to be downloaded. Once you are there, clone the SBGAT directory by running
 <pre>
 `git clone https://github.com/bbercovici/SBGAT.git`
 </pre>
 
 This will effectively download the entirety of the SBGAT GitHub repo and create a folder named "SBGAT".
+
+## Compiling and installing **SbgatCore**
+1. For Mac users, ensure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file of SBGAT:
+<pre>
+# Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
+set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
+</pre>
