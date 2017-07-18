@@ -104,7 +104,7 @@ to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...
 
 # Qt
 Getting Qt is pretty straightforward using the official online installer.
-[Follow the installation procedure on Qt website to download and install the latest version of Qt](https://www.qt.io/download-open-source/)
+[Follow the installation procedure on Qt website to download and install the latest version of the open source Qt distribution](https://www.qt.io/download-open-source/)
 
 # VTK
 
