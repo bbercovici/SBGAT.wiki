@@ -13,7 +13,7 @@ This will effectively download the entirety of the SBGAT GitHub repo and create 
 # Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
 set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
 </pre>
-2. In the `SbgatCore` directory, `cd` to the empty `build` directory  
+2. While in `SbgatCore/`, `cd` to the empty `build` directory  
 3. Type
 <pre>
 make
@@ -27,7 +27,7 @@ make install
 # Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
 set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
 </pre>
-2. In the `SbgatGui` directory, `cd` to the empty `build` directory  
+2. While in `SbgatGui/`, `cd` to the empty `build` directory  
 3. Type
 <pre>
 make
