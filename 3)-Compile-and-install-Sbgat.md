@@ -13,3 +13,10 @@ This will effectively download the entirety of the SBGAT GitHub repo and create 
 # Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
 set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
 </pre>
+2. In the `SbgatCore` directory, `cd` to the empty `build` directory  
+3. Type
+<pre>
+make
+make install
+</pre>
+4. The compilation and installation of the library should proceed without error. You can now explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
