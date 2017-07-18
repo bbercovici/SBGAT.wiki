@@ -46,7 +46,7 @@ sudo apt-get install libboost-all-dev
 # SbgatCore dependencies
 
 
-## Build GCC from source
+## Build GCC from source (Mac users only)
 
 By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
 
