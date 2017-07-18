@@ -18,7 +18,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 CMake can either be obtained from https://cmake.org/download/, after downloading and compiling the latest source files.
 If you prefer to use your favorite package manager (like Homebrew on MacOSX and `apt-get` on Ubuntu), be aware that you will not be getting the most recent version of CMake.
 
-### Mac
+### Mac users
 <pre>
 brew update 
 brew install cmake
@@ -26,7 +26,7 @@ brew install cmake
 
 > `brew update` should be run occasionally
 
-### Linux (Ubuntu)
+### Linux (Ubuntu) users
 <pre>
 sudo apt-get install cmake
 </pre>
