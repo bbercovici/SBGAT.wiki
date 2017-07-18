@@ -16,6 +16,7 @@ set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
 2. While in `SbgatCore/`, `cd` to the empty `build` directory  
 3. Type
 <pre>
+cmake ..
 make
 make install
 </pre>
@@ -30,6 +31,7 @@ set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
 2. While in `SbgatGui/`, `cd` to the empty `build` directory  
 3. Type
 <pre>
+cmake ..
 make
 </pre>
 4. The compilation of the program should proceed without error. The launch command simply is 
