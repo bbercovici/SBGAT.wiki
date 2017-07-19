@@ -7,3 +7,5 @@ The Doxygen documentation of SGBAT can be found here: https://bbercovici.github.
 Supported platforms:
 * SBGAT can be run on MacOS X and on Linux 
 * Windows systems are not supported as of now
+
+![Visualization of gravity slopes on KW4 Alpha](http://imgur.com/fEvACWu)
