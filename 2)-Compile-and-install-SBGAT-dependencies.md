@@ -133,10 +133,15 @@ Note that compiling VTK can take between 30 minutes and an hour. If the compiler
 
 ## Linux (Ubuntu)
 
-The following three packages appear to be necessary in order to compile VTK:
+The following packages appear to be necessary in order to compile VTK:
 
 <pre>
 sudo apt-get install libxt-dev mesa-common-dev libgl1-mesa-dev 
 </pre>
+
+<pre>
+conda install libgcc
+</pre>
+
 
 After configuring the VTK build using the same command sequence as before (after changing the paths to reflect the install locations of Qt and such), building VTK should be straightforward.
