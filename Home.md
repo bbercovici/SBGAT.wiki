@@ -8,4 +8,4 @@ Supported platforms:
 * SBGAT can be run on MacOS X and on Linux 
 * Windows systems are not supported as of now
 
-[Imgur](http://i.imgur.com/fEvACWu.png)
+![Visualization of gravity slopes on KW4 Alpha](http://i.imgur.com/fEvACWu.png)
