@@ -141,4 +141,11 @@ Note that compiling VTK can take between 30 minutes and an hour. If the compiler
 > A good sanity check is to download, compile and run a simple VTK example file such as [this one](http://www.vtk.org/Wiki/VTK/Examples/Cxx/GeometricObjects/Sphere). Not only it is a good way to ensure that everything is in order, but it is a good approach to become familiar with a given VTK module when you are not so sure what the said module does.
 
 ## Linux
-TBD
+
+The following three packages appear to be necessary in order to compile VTK:
+
+<pre>
+sudo apt-get install libxt-dev mesa-common-dev libgl1-mesa-dev 
+</pre>
+
+After configuring the VTK build using the same command sequence as before (after changing the paths to reflect the install locations of Qt and such), building VTK should be straightforward.
