@@ -1,4 +1,4 @@
-Welcome to the SBGAT wiki!
+Welcome to the **S**mall **B**ody **G**eophysical **A**nalyses **T**oolbox (SBGAT) wiki!
 
 This document is meant to help you downloading, compiling and running SBGAT and its dependencies on your platform. 
 
