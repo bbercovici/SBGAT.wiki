@@ -44,15 +44,18 @@ By default, Apple's Clang does not come with OpenMP support. Fortunately, [there
 
 First, check if you have already installed GCC from Homebrew by typing
 
-` brew ls --versions gcc`
+<pre>
+brew ls --versions gcc
+</pre>
 
 If this command returns a non-empty output, do
-
-`brew reinstall gcc --without-multilib`
-
+<pre>
+brew reinstall gcc --without-multilib
+</pre>
 otherwise,
-
-`brew install gcc --without-multilib`
+<pre>
+brew install gcc --without-multilib
+</pre>
 
 Any of those two commands will download the GCC sources from Homebrew (`gcc 6.3.0_1` as of 03/27/17) and compile them.
 
@@ -69,27 +72,29 @@ Their installation procedure is fairly similar and boils down to the following s
 
 2) Add 
 
-`set (CMAKE_POSITION_INDEPENDENT_CODE ON)`
+<pre>
+set (CMAKE_POSITION_INDEPENDENT_CODE ON)
+</pre>
 
 to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...) before calling `cmake` in the next step. Otherwise errors may arise when compiling or when linking with Armadillo
 
-3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries:
+3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries (assuming an out-of-source build)
 
-`cmake .` or `cmake ..` (out-of-source build)
-
-`make`
-
-`sudo make install` (will copy all the dynamic libraries and includes to /usr/local/lib and /usr/local/include)
+<pre>
+cmake ..
+make
+sudo make install
+</pre>
 
 ## Armadillo
 1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
 2) Move to the directory where the archive was extracted and run
 
-`cmake .`
-
-`make`
-
-`sudo make install`
+<pre>
+cmake .
+make
+sudo make install
+</pre>
  
 # SbgatGui dependencies
 
