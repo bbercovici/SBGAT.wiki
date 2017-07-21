@@ -138,15 +138,20 @@ Note that compiling VTK can take between 30 minutes and an hour. If the compiler
 
 ## Linux (Ubuntu)
 
-The following packages appear to be necessary in order to compile VTK:
+Repeat steps 1. and 2. from the Mac instructions above, keeping in mind that the Qt install directories will be different then. Then call `make -j` (and `make install` if you so desire).
 
+
+### VTK behavior at runtime on Linux
+
+VTK can make SbgatGui crash upon launch despite a successful VTK and SbgatGui build. 
+
+### What if render window interactions are slow?
+
+You may notice some lag while interacting with the shape displayed in the render window interactions
+
+If your computer is equipped with a recent NVidia GPU, download the latest NVidia drivers from `apt-get`. As of July 2017:
 <pre>
-sudo apt-get install libxt-dev mesa-common-dev libgl1-mesa-dev 
+sudo apt-get install nvidia-384
 </pre>
 
-<pre>
-conda install libgcc
-</pre>
-
-
-After configuring the VTK build using the same command sequence as before (after changing the paths to reflect the install locations of Qt and such), building VTK should be straightforward.
+Rebooting the system should then yield noticeable improvements.
