@@ -142,7 +142,7 @@ Repeat steps 1. and 2. from the Mac instructions above, keeping in mind that the
 
 ### What if render window interactions are slow?
 
-You may notice some lag while interacting with the shape displayed in the render window interactions
+You may notice some lag while interacting with the shape displayed in the render window.
 
 If your computer is equipped with a recent NVidia GPU, download the latest NVidia drivers from `apt-get`. As of July 2017:
 <pre>
