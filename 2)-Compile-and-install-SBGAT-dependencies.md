@@ -140,11 +140,6 @@ Note that compiling VTK can take between 30 minutes and an hour. If the compiler
 
 Repeat steps 1. and 2. from the Mac instructions above, keeping in mind that the Qt install directories will be different then. Then call `make -j` (and `make install` if you so desire).
 
-
-### VTK behavior at runtime on Linux
-
-VTK can make SbgatGui crash upon launch despite a successful VTK and SbgatGui build. 
-
 ### What if render window interactions are slow?
 
 You may notice some lag while interacting with the shape displayed in the render window interactions
