@@ -44,7 +44,7 @@ set (QT_CMAKE_CONFIG_LINUX "~/Qt5.7.1/5.7/gcc_64/lib/cmake/")
 
 </pre>
 2. While in `SbgatGui/`, `cd` to the empty `build` directory  
-3. Type
+3. Run
 <pre>
 cmake ..
 make
