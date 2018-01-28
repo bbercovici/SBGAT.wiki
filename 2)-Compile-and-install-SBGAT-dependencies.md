@@ -15,7 +15,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 ## CMake 
 
-CMake should be obtained directly from https://cmake.org/download/. After downloading the tarball, compiling and installing should be as simple as running the following command sequence inside the extracted folder:
+[CMake sources can be retrieved here ](https://cmake.org/download/.) After downloading the archive, compiling and installing should be as simple as running the following command sequence inside the extracted folder:
 
 <pre>
 ./bootstrap
