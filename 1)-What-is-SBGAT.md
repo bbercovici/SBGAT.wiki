@@ -39,5 +39,5 @@ SBGAT will be able to take a variety of input files. As of today, only Wavefront
 * **Qt** (/kjuːt/ "cute"), a cross-platform application framework (https://www.qt.io/)
 
 
-The following sections provides installation guidelines the aforementioned dependencies.
+The next pages provides installation guidelines for the aforementioned dependencies.
    
