@@ -8,3 +8,5 @@ Supported platforms:
 * MacOS X and on Linux 
 
 ![Visualization of gravity slopes on KW4 Alpha](http://i.imgur.com/fEvACWu.png)
+
+![Visualization of a trajectory in Itokawa's body-fixed frame](https://i.imgur.com/xXRy1DY.png)
