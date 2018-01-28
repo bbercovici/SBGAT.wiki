@@ -8,10 +8,10 @@ git clone https://github.com/bbercovici/SBGAT.git
 This will effectively download the entirety of the SBGAT GitHub repo and create a `SBGAT/` directory.
 
 ## Compiling and installing **SbgatCore**
-1. For Mac users, ensure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file in `SbgatCore/`:
+1. For Mac users, make sure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file in `SbgatCore/`:
 <pre>
 # Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
-set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/6.3.0_1/bin/)
+set (OMP_FRIENDLY_GCC_PATH /usr/local/Cellar/gcc/7.2.0/bin/)
 </pre>
 2. While in `SbgatCore/`, `cd` to the empty `build` directory  
 3. Type
