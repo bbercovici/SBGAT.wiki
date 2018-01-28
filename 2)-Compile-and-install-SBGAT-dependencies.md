@@ -6,7 +6,7 @@
 
 ## Homebrew (Mac users only)
 
-MacOSX users can install Homebrew to gain access to an easy-to-use package manager. Homebrew can be installed 
+MacOSX users can install Homebrew to gain access to a powerful command-line package manager. Homebrew can be installed 
 by running the following command in the terminal:
 
 <pre>
