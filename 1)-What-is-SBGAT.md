@@ -24,7 +24,7 @@ SBGAT will be able to take a variety of input files. As of today, only Wavefront
 **Miscellaneous**
 * **RigidBodyKinematics** , a C++ library implementing useful rigid-body kinematics routines
 * **BOOST** libraries (http://www.boost.org/)
-* **CMake 3.X.X** at minimum
+* **CMake
 * **GFortran compiler** (Linux only)
 * **Homebrew** (Mac only)
 
