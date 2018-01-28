@@ -57,7 +57,7 @@ otherwise,
 brew install gcc --without-multilib
 </pre>
 
-Any of those two commands will download the GCC sources from Homebrew (`gcc 6.3.0_1` as of 03/27/17) and compile them.
+Any of those two commands will download the GCC sources from Homebrew's repositories (`gcc 7.2.0` as of 02/28/18) and compile them.
 
 > **Be aware that this process may take up to an hour**
 
