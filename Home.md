@@ -2,7 +2,7 @@ Welcome to the **S**mall **B**ody **G**eophysical **A**nalyses **T**oolbox (SBGA
 
 This document is meant to help you downloading, compiling and running SBGAT and its dependencies on your platform. 
 
-The Doxygen documentation of SGBAT can be found [here](https://bbercovici.github.io/sbgat-doc/index.html)
+[The Doxygen documentation of SGBAT can be found here](https://bbercovici.github.io/sbgat-doc/index.html).
 
 Supported platforms:
 * MacOS X and on Linux 
