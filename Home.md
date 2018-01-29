@@ -1,6 +1,6 @@
 Welcome to the **S**mall **B**ody **G**eophysical **A**nalyses **T**oolbox (SBGAT) wiki!
 
-This document is meant to help you downloading, compiling and running SBGAT and its dependencies on your platform. 
+This document is meant to help you download, compile and run SBGAT. 
 
 [The Doxygen documentation of SGBAT can be found here](https://bbercovici.github.io/sbgat-doc/index.html).
 
