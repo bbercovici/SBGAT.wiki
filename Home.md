@@ -7,6 +7,6 @@ The Doxygen documentation of SGBAT can be found here: https://bbercovici.github.
 Supported platforms:
 * MacOS X and on Linux 
 
-![Visualization of gravity slopes on KW4 Alpha](http://i.imgur.com/fEvACWu.png)
-
-![Visualization of a trajectory in Itokawa's body-fixed frame](https://i.imgur.com/xXRy1DY.png)
+[Visualization of gravity slopes on KW4 Alpha](http://i.imgur.com/fEvACWu.png)
+[SbgatGui example](https://i.imgur.com/x0tb7hL.jpg)
+[Visualization of a trajectory in Itokawa's body-fixed frame](https://i.imgur.com/xXRy1DY.png)
