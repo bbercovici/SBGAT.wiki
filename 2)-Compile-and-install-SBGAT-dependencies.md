@@ -3,6 +3,10 @@
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
 
+## YORPLib 
+
+[A library of functions enabling one to compute the coefficients of the Fourier decomposition of the force, torque induced by solar insulation over a polyhedral surface.](https://github.com/bbercovici/https://github.com/bbercovici/YORPLib)
+
 
 ## Homebrew (Mac users only)
 
