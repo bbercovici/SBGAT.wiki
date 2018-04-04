@@ -1,4 +1,15 @@
 # Miscellaneous dependencies
+
+## Armadillo
+1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
+2) Move to the directory where the archive was extracted and run
+
+<pre>
+cmake .
+make
+sudo make install
+</pre>
+ 
 ## RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
@@ -92,16 +103,6 @@ make
 sudo make install
 </pre>
 
-## Armadillo
-1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
-2) Move to the directory where the archive was extracted and run
-
-<pre>
-cmake .
-make
-sudo make install
-</pre>
- 
 # SbgatGui dependencies
 
 # Qt
