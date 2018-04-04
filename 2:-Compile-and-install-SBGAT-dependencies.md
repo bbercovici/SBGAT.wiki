@@ -9,7 +9,8 @@ cmake .
 make
 sudo make install
 </pre>
- 
+[Linux users may have to install additional libraries as explained here.](https://github.com/bbercovici/SBGAT/wiki/2:-Compile-and-install-SBGAT-dependencies#openblas-lapack-superlu-non-mac-users-only)
+
 ## RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
