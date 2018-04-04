@@ -1,5 +1,25 @@
 # Miscellaneous dependencies
 
+
+## Homebrew (Mac users only)
+
+MacOSX users can install Homebrew to gain access to a powerful command-line package manager. Homebrew can be installed 
+by running the following command in the terminal:
+
+<pre>
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+</pre>
+
+## CMake 
+
+[CMake sources can be retrieved here ](https://cmake.org/download/). After downloading the archive, compiling and installing should be as simple as running the following command sequence inside the extracted folder:
+
+<pre>
+./bootstrap
+make
+make install
+</pre>
+
 ## Armadillo
 1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
 2) Move to the directory where the archive was extracted and run
@@ -21,25 +41,6 @@ sudo make install
 
 ## SHARMLib 
 [A library of functions enabling one to compute and evaluate the spherical harmonics expansion of the exterior gravity field caused by a constant density polyhedron](https://github.com/bbercovici/SHARMLib)
-
-## Homebrew (Mac users only)
-
-MacOSX users can install Homebrew to gain access to a powerful command-line package manager. Homebrew can be installed 
-by running the following command in the terminal:
-
-<pre>
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-</pre>
-
-## CMake 
-
-[CMake sources can be retrieved here ](https://cmake.org/download/). After downloading the archive, compiling and installing should be as simple as running the following command sequence inside the extracted folder:
-
-<pre>
-./bootstrap
-make
-make install
-</pre>
 
 ## Boost Libraries
 
