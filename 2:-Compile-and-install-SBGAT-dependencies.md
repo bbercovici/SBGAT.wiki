@@ -1,7 +1,7 @@
 # Miscellaneous dependencies
 
 
-## Homebrew (Mac users only)
+## • Homebrew (Mac users only)
 
 MacOSX users can install Homebrew to gain access to a powerful command-line package manager. Homebrew can be installed 
 by running the following command in the terminal:
@@ -10,7 +10,7 @@ by running the following command in the terminal:
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 </pre>
 
-## [CMake](https://cmake.org/download/)
+## • [CMake](https://cmake.org/download/)
 
 After downloading and extracting the archive, 
 <pre>
@@ -19,7 +19,7 @@ make
 make install
 </pre>
 
-## [Armadillo](http://arma.sourceforge.net/download.html)
+## • [Armadillo](http://arma.sourceforge.net/download.html)
 
 After downloading and extracting the archive, 
 <pre>
@@ -30,18 +30,18 @@ sudo make install
 
 [Linux users may have to install additional libraries as explained here.](https://github.com/bbercovici/SBGAT/wiki/2:-Compile-and-install-SBGAT-dependencies#openblas-lapack-superlu-non-mac-users-only)
 
-## RigidBodyKinematics 
+## • RigidBodyKinematics 
 
 [A C++ implementation of various useful rigid body kinematics routines](https://github.com/bbercovici/RigidBodyKinematics)
 
-## YORPLib 
+## • YORPLib 
 
 [A library of functions enabling one to compute the coefficients of the Fourier decomposition of the force, torque induced by solar insulation over a polyhedral surface.](https://github.com/bbercovici/YORPLib)
 
-## SHARMLib 
+## • SHARMLib 
 [A library of functions enabling one to compute and evaluate the spherical harmonics expansion of the exterior gravity field caused by a constant density polyhedron](https://github.com/bbercovici/SHARMLib)
 
-## Boost Libraries
+## • Boost Libraries
 
 ### Mac users
 <pre>
@@ -53,13 +53,13 @@ brew install boost
 sudo apt-get install libboost-all-dev
 </pre>
 
-## [JSON by N.Lohmann, a lightweight C++ JSON parser](https://github.com/nlohmann/json)
+## • [JSON by N.Lohmann, a lightweight C++ JSON parser](https://github.com/nlohmann/json)
 
-## Qt
+## • Qt
 Getting *Qt* is pretty straightforward using the official online installer.
 [Follow the installation procedure on *Qt*'s website to download and install the latest version of the open source *Qt* distribution](https://www.qt.io/download-open-source/)
 
-## VTK
+## • VTK
 
 ### Download VTK Sources
 [The latest *VTK* release can be found on the *VTK* project website ](http://www.vtk.org/download/). 
@@ -110,7 +110,7 @@ sudo apt-get install nvidia-384
 Rebooting the system should then yield noticeable improvements.
 
 
-## Build GCC from source (Mac users only)
+## • Build GCC from source (Mac users only)
 
 By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
 
@@ -135,7 +135,7 @@ Any of those two commands will download the GCC sources from Homebrew's reposito
 
 The `CMakeLists.txt` file provided in SbgatCore directories will attempt to reset the compiler from Clang to the freshly compiled GCC.
 
-## OpenBLAS, LAPACK, SuperLU (Non-Mac users only)
+## • OpenBLAS, LAPACK, SuperLU (optional, non-Mac users only)
 These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
 
 Their installation procedure is fairly similar and boils down to the following steps:
