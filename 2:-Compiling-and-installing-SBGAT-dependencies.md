@@ -1,5 +1,3 @@
-# Miscellaneous dependencies
-
 
 ## • Homebrew (Mac users only)
 
