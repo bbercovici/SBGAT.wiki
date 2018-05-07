@@ -1,9 +1,4 @@
-
-
-
-
-
-At this time, the dependencies required by *SbgatCore* and *SbgatGui* should all be installed on your system. 
+At this time, the dependencies required by *SbgatCore* and *SbgatGui* should all be installed.
 
 Open a terminal window and `cd` to the folder where you would like the libraries to be downloaded. Once you are there, clone the `SBGAT` directory by running
 <pre>
