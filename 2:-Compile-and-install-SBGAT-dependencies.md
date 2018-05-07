@@ -52,56 +52,8 @@ brew install boost
 <pre>
 sudo apt-get install libboost-all-dev
 </pre>
-# SbgatCore dependencies
 
 
-## Build GCC from source (Mac users only)
-
-By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
-
-First, check if you have already installed GCC from Homebrew by typing
-
-<pre>
-brew ls --versions gcc
-</pre>
-
-If this command returns a non-empty output, do
-<pre>
-brew reinstall gcc --without-multilib
-</pre>
-otherwise,
-<pre>
-brew install gcc --without-multilib
-</pre>
-
-Any of those two commands will download the GCC sources from Homebrew's repositories (`gcc 7.2.0` as of 02/28/18) and compile them.
-
-> **Be aware that this process may take up to an hour**
-
-The `CMakeLists.txt` file provided in SbgatCore directories will attempt to reset the compiler from Clang to the freshly compiled GCC.
-
-## OpenBLAS, LAPACK, SuperLU (Non-Mac users only)
-These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
-
-Their installation procedure is fairly similar and boils down to the following steps:
-
-1) Download and extract the source tarball. The extracted archive contains the library .cpp/.hpp files along with additional Install/Build instructions (often times located in a `README.txt` or `INSTALL.txt` file) and a `CMakeLists.txt` file. 
-
-2) Add 
-
-<pre>
-set (CMAKE_POSITION_INDEPENDENT_CODE ON)
-</pre>
-
-to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...) before calling `cmake` in the next step. Otherwise errors may arise when compiling or when linking with Armadillo
-
-3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries (assuming an out-of-source build)
-
-<pre>
-cmake ..
-make
-sudo make install
-</pre>
 
 # Qt
 Getting Qt is pretty straightforward using the official online installer.
@@ -156,3 +108,52 @@ sudo apt-get install nvidia-384
 </pre>
 
 Rebooting the system should then yield noticeable improvements.
+
+
+## Build GCC from source (Mac users only)
+
+By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
+
+First, check if you have already installed GCC from Homebrew by typing
+
+<pre>
+brew ls --versions gcc
+</pre>
+
+If this command returns a non-empty output, do
+<pre>
+brew reinstall gcc --without-multilib
+</pre>
+otherwise,
+<pre>
+brew install gcc --without-multilib
+</pre>
+
+Any of those two commands will download the GCC sources from Homebrew's repositories (`gcc 7.2.0` as of 02/28/18) and compile them.
+
+> **Be aware that this process may take up to an hour**
+
+The `CMakeLists.txt` file provided in SbgatCore directories will attempt to reset the compiler from Clang to the freshly compiled GCC.
+
+## OpenBLAS, LAPACK, SuperLU (Non-Mac users only)
+These three libraries can be compiled from their sources, available on their respective website (http://www.netlib.org/lapack/, www.openblas.net, http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
+
+Their installation procedure is fairly similar and boils down to the following steps:
+
+1) Download and extract the source tarball. The extracted archive contains the library .cpp/.hpp files along with additional Install/Build instructions (often times located in a `README.txt` or `INSTALL.txt` file) and a `CMakeLists.txt` file. 
+
+2) Add 
+
+<pre>
+set (CMAKE_POSITION_INDEPENDENT_CODE ON)
+</pre>
+
+to the `CMakeLists.txt` of the library (which can be OpenBLAS, LAPAC, SuperLU...) before calling `cmake` in the next step. Otherwise errors may arise when compiling or when linking with Armadillo
+
+3) Unless specified otherwise in the Install/Build instructions, running the following commands sequentially should be sufficient to build and install the libraries (assuming an out-of-source build)
+
+<pre>
+cmake ..
+make
+sudo make install
+</pre>
