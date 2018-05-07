@@ -16,7 +16,7 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 SBGAT will be able to take a variety of input files. As of today, only Wavefront OBJ files are supported. There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
-*SbgatCore* and *SbgatGui* require a number of dependencies. See the following pages for detailed installation guidelines.
+*SbgatCore* and *SbgatGui* require a number of dependencies that are listed below. See the following pages for detailed installation guidelines.
 
 * [*Boost*](http://www.boost.org/)
 * *CMake*
