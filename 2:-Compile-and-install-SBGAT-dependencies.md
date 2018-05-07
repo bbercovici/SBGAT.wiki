@@ -55,22 +55,22 @@ sudo apt-get install libboost-all-dev
 
 
 
-# Qt
+## Qt
 Getting Qt is pretty straightforward using the official online installer.
 [Follow the installation procedure on Qt website to download and install the latest version of the open source Qt distribution](https://www.qt.io/download-open-source/)
 
-# VTK
+## VTK
 
-## Download VTK Sources
+### Download VTK Sources
 [The latest VTK release can be found on the VTK project website ](http://www.vtk.org/download/). 
 
 Create a VTK directory in which you will save the downloaded sources, like so. Create an empty `VTK_release_build` directory alongside `VTK_source`. Compilation will take place in the former.
 
 ![VTK directory structure. The parent VTK directory can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
 
-## Build VTK
+### Build VTK
 
-### Mac 
+#### Mac 
 
 The following `cmake` command will configure *VTK* on a Mac for usage with *Qt* installed at a non-standard location. The `-DVTK_USE_QVTK:BOOL=ON` , `-DVTK_USE_GUISUPPORT:BOOL=ON` , `-DVTK_Group_Qt:BOOL=ON` , `-DModule_vtkIOExportOpenGL2:BOOL=ON` and `-DVTK_RENDERING_BACKEND:STRING=OpenGL2` as well as the *Qt*-related flags can be skipped if you do not intend to build *SbgatGUI*.
 
@@ -94,11 +94,11 @@ make install
 
 where 'N' should be the number of cores on your computer (setting N > 1 would put more threads on the compiling job, thus reducing its duration). Compiling VTK can take between 30 minutes and an hour. 
 
-## Linux (Ubuntu)
+#### Linux (Ubuntu)
 
 Instructions are similar as above, minus the Qt paths directories which may be different then. 
 
-### What if render window interactions are slow?
+#### What if render window interactions are slow?
 
 You may notice some lag while interacting with the shape displayed in the render window.
 
