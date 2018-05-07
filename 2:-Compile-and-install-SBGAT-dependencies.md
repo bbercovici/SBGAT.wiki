@@ -10,25 +10,24 @@ by running the following command in the terminal:
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 </pre>
 
-## CMake 
+## [CMake](https://cmake.org/download/)
 
-[CMake sources can be retrieved here ](https://cmake.org/download/). After downloading the archive, compiling and installing should be as simple as running the following command sequence inside the extracted folder:
-
+After downloading and extracting the archive, 
 <pre>
 ./bootstrap
 make
 make install
 </pre>
 
-## Armadillo
-1) Download the latest Armadillo files from http://arma.sourceforge.net/download.html and extract them
-2) Move to the directory where the archive was extracted and run
+## [Armadillo](http://arma.sourceforge.net/download.html)
 
+After downloading and extracting the archive, 
 <pre>
 cmake .
 make
 sudo make install
 </pre>
+
 [Linux users may have to install additional libraries as explained here.](https://github.com/bbercovici/SBGAT/wiki/2:-Compile-and-install-SBGAT-dependencies#openblas-lapack-superlu-non-mac-users-only)
 
 ## RigidBodyKinematics 
@@ -59,7 +58,6 @@ sudo apt-get install libboost-all-dev
 ## Build GCC from source (Mac users only)
 
 By default, Apple's Clang does not come with OpenMP support. Fortunately, [there exists a way around](https://shawnliu.me/post/configuring-openmp-and-mpi-on-mac/), which consists in rebuilding the GCC compiler from source and using it instead of Clang.
-
 
 First, check if you have already installed GCC from Homebrew by typing
 
@@ -105,8 +103,6 @@ make
 sudo make install
 </pre>
 
-# SbgatGui dependencies
-
 # Qt
 Getting Qt is pretty straightforward using the official online installer.
 [Follow the installation procedure on Qt website to download and install the latest version of the open source Qt distribution](https://www.qt.io/download-open-source/)
@@ -124,11 +120,14 @@ Create a VTK directory in which you will save the downloaded sources, like so. C
 
 ### Mac 
 
+The following `cmake` command will configure *VTK* on a Mac for usage with *Qt* installed at a non-standard location. The `-DVTK_USE_QVTK:BOOL=ON` , `-DVTK_USE_GUISUPPORT:BOOL=ON` , `-DVTK_Group_Qt:BOOL=ON` , `-DModule_vtkIOExportOpenGL2:BOOL=ON` and `-DVTK_RENDERING_BACKEND:STRING=OpenGL2` as well as the *Qt*-related flags can be skipped if you do not intend to build *SbgatGUI*.
+
 <pre>
 cd VTK_build
 cmake  ../VTK_source/ -G "Unix Makefiles" -DCMAKE_PREFIX_PATH:PATH=/Users/bbercovici/Qt/5.10.0/clang_64/ -DVTK_USE_QVTK:BOOL=ON -DCMAKE_INSTALL_PREFIX=/usr/local -DVTK_USE_GUISUPPORT:BOOL=ON -DQT_QMAKE_EXECUTABLE:PATH=~/Qt/5.10.0/clang_64/bin/qmake -DVTK_Group_Qt:BOOL=ON -DVTK_QT_VERSION:STRING=5 -DModule_vtkIOExportOpenGL2:BOOL=ON -DVTK_USE_CXX11_FEATURES:BOOL=ON -DVTK_RENDERING_BACKEND:STRING=OpenGL2
 </pre>
-Note that the current Qt version (Qt 5.10.0) explicitly appears at two locations in the cmake command. You will have to change this version number if a different version of Qt lives on your system.
+
+Note that the Qt version (Qt 5.10.0) explicitly appears at two locations in the cmake command. You will have to change this version number if a different version of Qt lives on your system. 
 
 > It is possible to add a debug flag to the cmake command (-DVTK_DEBUG_LEAKS:BOOL=ON) so as to build VTK debug classes.
 
