@@ -28,6 +28,7 @@ SBGAT will be able to take a variety of input files. As of today, only Wavefront
 * [*RigidBodyKinematics*](https://github.com/bbercovici/RigidBodyKinematics)
 * [*YORPLib*](https://github.com/bbercovici/YORPLib)
 * [*SHARMLib*](https://github.com/bbercovici/SHARMLib)
+* [JSON for Modern C++ by N.Lohmann](https://github.com/nlohmann/json)
 
 The following dependencies may be required on some platforms
 
