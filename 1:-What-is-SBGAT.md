@@ -17,27 +17,24 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 SBGAT will be able to take a variety of input files. As of today, only Wavefront OBJ files are supported. There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
-*SbgatCore* and *SbgatGui* require a number of dependencies. They are listed below by categories. 
+*SbgatCore* and *SbgatGui* require a number of dependencies. See the following pages provide installation guidelines for detailed installation guidelines.
 
-> If you are only interested in running SbgatCore without SbgatGui, you only need to install the dependencies listed in the "Miscellaneous" and "SbgatCore" categories.
-
-*Miscellaneous* : 
-* *RigidBodyKinematics* , a C++ library implementing useful rigid-body kinematics routines
 * [*Boost*](http://www.boost.org/)
 * *CMake*
-* *GFortran compiler* (Linux only)
 * *Homebrew* (Mac only)
-
-*SbgatCore* : 
 * [*Armadillo*](http://arma.sourceforge.net/)
+* [*The Visualization Toolkit (VTK)*](http://www.vtk.org/)
+* [*Qt*](https://www.qt.io/)
+* [*RigidBodyKinematics*](https://github.com/bbercovici/RigidBodyKinematics)
+* [*YORPLib*](https://github.com/bbercovici/YORPLib)
+* [*SHARMLib*](https://github.com/bbercovici/SHARMLib)
+
+The following dependencies may be required on some platforms
+
 * [*OpenBLAS*](www.openblas.net)
 * [*LAPACK*](http://www.netlib.org/lapack/)
 * [*SuperLU*](http://crd-legacy.lbl.gov/~xiaoye/SuperLU/#superlu)
-
-*SbgatGui* : 
-* [*The Visualization Toolkit (VTK)*](http://www.vtk.org/)
-* [*Qt*](https://www.qt.io/)
+* *GFortran compiler* 
 
 
-The next pages provides installation guidelines for the aforementioned dependencies.
    
