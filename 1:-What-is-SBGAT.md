@@ -2,7 +2,7 @@
 The Small Body Geophysical Analysis Tool (SBGAT) is comprised of two building blocks:
 
 * *SbgatCore* : the backend block housing various computationally-intensive algorithms such as Polyhedron Gravity Model evaluations, Spherical Harmonics computation,...
-* *SbgatGui* : the frontend block relying on *QT* and *VTK* to enable easy interaction and analysis on small body shape models.
+* *SbgatGui* : the frontend block relying on *Qt* and *VTK* to enable easy interaction and analysis on small body shape models.
 
 
 The mindset behind SBGAT is to facilitate sequential modification and analysis of small body shape models (that of asteroids, comets, ...) by providing users with a computationally efficient, user-friendly software allowing them to 
@@ -17,7 +17,7 @@ The mindset behind SBGAT is to facilitate sequential modification and analysis o
 SBGAT will be able to take a variety of input files. As of today, only Wavefront OBJ files are supported. There is no need to provide supplemental information such as surface normals since those will be recomputed internally, ensuring data consistency when surface alterations are introduced.
 
 ## Dependencies
-*SbgatCore* and *SbgatGui* require a number of dependencies. See the following pages provide installation guidelines for detailed installation guidelines.
+*SbgatCore* and *SbgatGui* require a number of dependencies. See the following pages for detailed installation guidelines.
 
 * [*Boost*](http://www.boost.org/)
 * *CMake*
