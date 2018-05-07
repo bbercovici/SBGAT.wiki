@@ -1,3 +1,67 @@
+
+## Installation: 
+
+### Mac users
+
+[Homebrew](https://brew.sh/) can be used to install SBGAT's components and dependencies. Homebrew install options differ whether you want to use *SbgatGui* or just the core classes of *SbgatCore*. This is justified by *SbgatCore*'s dependency on *VTK*, as *VTK* needs to know whether it must be linked against *Qt* at build time.
+
+#### With SbgatGui
+
+    brew tap bbercovici/self
+    brew update
+    brew install sbgat-core --with-qt
+    brew install sbgat-gui
+
+The *SbgatGui* executable will be simlinked to `/usr/local/bin` .
+
+#### Without SbgatGui
+
+    brew tap bbercovici/self
+    brew update
+    brew install sbgat-core
+
+If you change your mind and decide you want the *SbgatGui* component, run:
+
+    brew uninstall sbgat-core
+    brew uninstall vtk
+    
+before reinstalling.
+
+
+### Linux & Mac users
+
+[Refer to the detailed installation instructions](https://github.com/bbercovici/SBGAT/wiki/2:-Compile-and-install-SBGAT-dependencies).
+
+## Getting updates
+
+### Mac users
+
+Assuming that *SbgatCore* was installed with Homebrew:
+
+    brew update
+    brew upgrade sbgat-core
+
+If installed, after updating Homebrew, *SbgatGui* can be also upgraded:
+
+    brew upgrade sbgat-gui
+
+
+### Linux & Mac users
+
+Check each of SBGAT's dependencies repository and SBGAT's repository itself for updates. Assuming that the current directory is the original Git local repository for the component you wish to update, run :
+
+    git pull
+    cd build
+    cmake ..
+    make
+    make install
+
+to apply the update (if any).
+
+
+
+
+
 At this time, the dependencies required by *SbgatCore* and *SbgatGui* should all be installed on your system. 
 
 Open a terminal window and `cd` to the folder where you would like the libraries to be downloaded. Once you are there, clone the `SBGAT` directory by running
