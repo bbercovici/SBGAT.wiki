@@ -53,8 +53,8 @@ brew install boost
 sudo apt-get install libboost-all-dev
 </pre>
 
-## • [JSON for Modern C++ by N.Lohmann, a lightweight C++ JSON parser](https://github.com/nlohmann/json)
-A one-header-only JSON parser for C++. Can be retrieved from Homebrew as explained on the project's GitHub repository Readme.
+## • [JSON for Modern C++ by N.Lohmann](https://github.com/nlohmann/json)
+A lightweight C++ JSON parser. Can be retrieved from Homebrew as explained on the project's GitHub repository Readme.
 
 ## • Qt
 Getting *Qt* is pretty straightforward using the official online installer.
