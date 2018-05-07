@@ -7,7 +7,7 @@ git clone https://github.com/bbercovici/SBGAT.git
 
 This will effectively download the entirety of the SBGAT GitHub repo and create a `SBGAT/` directory.
 
-## Compiling and installing **SbgatCore**
+## Compiling and installing *SbgatCore*
 1. For Mac users, make sure that the path to the OMP-friendly GCC compiler built from the source is properly set. This can be set at the top of the CMakeLists.txt file in `SbgatCore/`:
 <pre>
 # Path to OMP-Friendly GCC Compiler (Will only be used on Mac OS systems)
@@ -20,9 +20,9 @@ cmake ..
 make
 make install
 </pre>
-4. The compilation and installation of the library should proceed without error. You can now build the tests in `Tests` or explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
+4. You can now build the tests in `Tests` or explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
 
-## Compiling and running **SbgatGUI**
+## Compiling and running *SbgatGUI*
 1. For Mac users, ensure that the following paths are properly set:
    * Path to OMP-friendly GCC compiler built from the source  
    * Whichever path to the Qt5 cmake files that corresponds to your system (Linux or Mac)
