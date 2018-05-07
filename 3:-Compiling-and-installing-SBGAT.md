@@ -20,7 +20,7 @@ cmake ..
 make
 make install
 </pre>
-4. The compilation and installation of the library should proceed without error. You can now explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
+4. The compilation and installation of the library should proceed without error. You can now build the tests in `Tests` or explore the `Examples` directory at the top level of the `SBGAT` folder and start using **SBGAT**
 
 ## Compiling and running **SbgatGUI**
 1. For Mac users, ensure that the following paths are properly set:
