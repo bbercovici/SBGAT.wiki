@@ -53,18 +53,18 @@ brew install boost
 sudo apt-get install libboost-all-dev
 </pre>
 
-
+## [JSON by N.Lohmann, a lightweight C++ JSON parser](https://github.com/nlohmann/json)
 
 ## Qt
-Getting Qt is pretty straightforward using the official online installer.
-[Follow the installation procedure on Qt website to download and install the latest version of the open source Qt distribution](https://www.qt.io/download-open-source/)
+Getting *Qt* is pretty straightforward using the official online installer.
+[Follow the installation procedure on *Qt*'s website to download and install the latest version of the open source *Qt* distribution](https://www.qt.io/download-open-source/)
 
 ## VTK
 
 ### Download VTK Sources
-[The latest VTK release can be found on the VTK project website ](http://www.vtk.org/download/). 
+[The latest *VTK* release can be found on the *VTK* project website ](http://www.vtk.org/download/). 
 
-Create a VTK directory in which you will save the downloaded sources, like so. Create an empty `VTK_release_build` directory alongside `VTK_source`. Compilation will take place in the former.
+Create a *VTK* directory in which you will save the downloaded sources, like so. Create an empty `VTK_release_build` directory alongside `VTK_source`. Compilation will take place in the former.
 
 ![VTK directory structure. The parent VTK directory can for instance be in ~/](http://i.imgur.com/JNldbOS.png)
 
