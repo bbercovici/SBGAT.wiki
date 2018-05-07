@@ -1,4 +1,4 @@
-## Brief
+## SBGAT in brief
 The Small Body Geophysical Analysis Tool (SBGAT) is comprised of two building blocks:
 
 * *SbgatCore* : the backend block housing various *shape-centric* algorithms: polyhedron-gravity model, gravuty spherical harmonics expansion construction and evaluation, YORP coefficients calculation, ...
