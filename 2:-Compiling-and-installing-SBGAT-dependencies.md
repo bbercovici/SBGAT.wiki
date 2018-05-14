@@ -52,7 +52,7 @@ sudo apt-get install libboost-all-dev
 </pre>
 
 ## • [JSON for Modern C++ by N.Lohmann](https://github.com/nlohmann/json)
-A lightweight C++ JSON parser. Can be retrieved from Homebrew as explained on the project's GitHub repository Readme.
+A lightweight C++ JSON parser. Nothing to do here as this one-header file library is already included in SbgatCore =)
 
 ## • Qt
 Getting *Qt* is pretty straightforward using the official online installer.
