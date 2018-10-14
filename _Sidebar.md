@@ -1,4 +1,4 @@
-1.[Home](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual)
+1.[SBGAT User's Manual](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual)
 + [SBGATRefFrame](https://github.com/bbercovici/SBGAT/wiki/5:--sbgatrefframe)
 + [SBGATFrameGraph](https://github.com/bbercovici/SBGAT/wiki/5:--sbgatframegraph)
 + [SBGATPolyhedronGravityModel](https://github.com/bbercovici/SBGAT/wiki/5:--sbgatpolyhedrongravitymodel)
