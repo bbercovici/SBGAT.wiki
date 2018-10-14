@@ -144,9 +144,9 @@ double pgm_pot = pgm_filter -> GetPotential(pos);//potential expressed in m^2/s^
 pgm_filter -> GetPotentialAcceleration(pos,pgm_pot, pgm_acc);// compute both
 
 ```
-<aside class="notice">
-The coordinates of the query point and the gravity acceleration are expressed in whichever frame the shape model came in. Ensuring that the shape model is centered at its center-of-mass is recommended.
-</aside>
+
+> The coordinates of the query point and the gravity acceleration are expressed in whichever frame the shape model came in. Ensuring that the shape model is centered at its center-of-mass and aligned with its principal axes is recommended. `SbgatGui` provides an alignment function that ensures this is the case.
+
 
 
 
