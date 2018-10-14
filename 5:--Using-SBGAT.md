@@ -24,7 +24,24 @@ A typical frame graph would then look something like
                  L
 
 ```
- 
+
+Creating such a graph requires 
+```
+        // Creating the frame graph
+        SBGATFrameGraph frame_graph;
+        
+
+        // Adding frames to the graph
+	frame_graph.add_frame("N");
+	frame_graph.add_frame("B");
+        frame_graph.add_frame("L");
+        frame_graph.add_frame("S");
+
+        // Adding edges to the graph
+	frame_graph.add_transform("N","B");
+        frame_graph.add_transform("N","S");
+        frame_graph.add_transform("B","L");
+```
 ## SBGATPolyhedronGravityModel
 ## SBGATMassProperties
 ## SBGATSrpYorp
