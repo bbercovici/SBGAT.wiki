@@ -10,5 +10,5 @@
 + [SBGATObs](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual#sbgatobs)
 + [SBGATObsRadar](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual#sbgatobsradar)
 + [SBGATObsLightcurve](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual#sbgatobslightcurve)
-++ [SBGATTrajectory](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual#sbgattrajectory)
++ [SBGATTrajectory](https://github.com/bbercovici/SBGAT/wiki/5:--SBGAT-User's-Manual#sbgattrajectory)
 
