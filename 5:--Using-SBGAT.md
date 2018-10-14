@@ -1,6 +1,6 @@
 # SbgatCore
 
-The following proposes a breakdown of the functionalities of SbgatCore
+Here is a breakdown of `SbgatCore` capabilities. This is not nearly as exhaustive as the technical documentation, but more geared towards helping users to embed SBGAT in their own software.
 
 ## SBGATRefFrame
 `SBGATRefFrame` is used to represent a reference frame : the conjunction of an origin and a set of three orthogonal vectors defining the orientation of this frame with respect to another. This class is not used on its own, but is wrapped within an instance of `SBGATFrameGraph`. 
