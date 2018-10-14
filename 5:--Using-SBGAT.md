@@ -74,6 +74,80 @@ The last argument of `convert` is set to `false` by default.
 
 
 ## SBGATPolyhedronGravityModel
+
+`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. 
+
+The construction of the Polyhedron shape model of the primary KW4 asteroid from an `.obj` shape model can be done like so
+
+```
+        // Reading the shape model from file
+	vtkSmartPointer<vtkOBJReader> reader = vtkSmartPointer<vtkOBJReader>::New();
+	reader -> SetFileName("../input/KW4Alpha.obj");
+	reader -> Update(); 
+
+	// Setting the density
+	double density = 2000.0;//Density of KW4 (kg/m^3). 
+
+	// An instance of SBGATPolyhedronGravityModel is created to evaluate the PGM of 
+	// the considered polytdata
+	vtkSmartPointer<SBGATPolyhedronGravityModel> pgm_filter = vtkSmartPointer<SBGATPolyhedronGravityModel>::New();
+	pgm_filter -> SetInputConnection(reader -> GetOutputPort());
+	pgm_filter -> SetDensity(density);
+	pgm_filter -> SetScaleKiloMeters();// The input shape model has its coordinates expressed in km 
+	pgm_filter -> Update();
+```
+
+We can now break down the above code step by step:
+1. Reading the shape model from file
+```
+vtkSmartPointer<vtkOBJReader> reader = vtkSmartPointer<vtkOBJReader>::New();
+reader -> SetFileName("../input/KW4Alpha.obj");
+reader -> Update(); 
+```
+This three lines simply create an instance of VTK's `vtkOBJReader` allowing us to parse and load `.obj` files. The `Update()` call is critical and should not be left-out. The output of this filter is effectively an instance of `vtkPolyData`, representing the polyhedron. The creation of this object can be differed through the use of `GetOutputPort`. The object could have been retrieved by calling `reader -> GetOutputData()` instead. Refer to the VTK documentation for more insight on VTK's filters.
+
+2. Setting the density
+```
+double density = 2000.0; // Density of KW4 (kg/m^3). 
+```
+Note that SI units are **always** used when asked for density or other intrinsic parameters. But one could ask "What if my shape model coordinates are expressed in kilometers?". This is addressed in the next block of code
+
+3. An instance of SBGATPolyhedronGravityModel is created to evaluate the PGM of the considered polytdata
+
+An instance of `SBGATPolyhedronGravityModel` is created
+```
+vtkSmartPointer<SBGATPolyhedronGravityModel> pgm_filter = vtkSmartPointer<SBGATPolyhedronGravityModel>::New();
+```
+The input port of this filter is connected to the output port of the reader. Again, this could have been replaced with `SetInputData` if a smart pointer to a `vtkPolydata` was readily available
+```
+	pgm_filter -> SetInputConnection(reader -> GetOutputPort());
+```
+The density is set
+```
+	pgm_filter -> SetDensity(density);
+```
+This is were the units ambiguity is resolved. Since the provided shape model is expressed in kilometers, the `SetScaleKiloMeters` will automatically rescale it so as to have its coordinates expressed in meters in the `vtkPolyData`. 
+```
+	pgm_filter -> SetScaleKiloMeters();// The input shape model has its coordinates expressed in km 
+```
+The dyads of the polyhedron gravity model are finally constructed and stored.
+```
+	pgm_filter -> Update();
+```
+
+
+
+
+
+
+
+
+
+More analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
+```
+Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron derived and compared with harmonic and mascon gravitation representations of asteroid 4769 Castalia. Celestial Mechanics and Dynamical Astronomy, 65(3), 313–344. https://doi.org/10.1007/BF00053511
+```
+ 
 ## SBGATMassProperties
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
