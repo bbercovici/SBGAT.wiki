@@ -45,7 +45,7 @@ Creating such a graph can be achieved through
 
 Notice the order of the arguments in the `add_transform` method. The first argument refers to the *parent* frame, while the second one denotes the *child* frame. By default, all frame transforms have their origin and their attitude MRP set to `(0,0,0)`. 
 
-Specifying non-trivial frame transforms can be like so (for the specific case of the `B`,`N` transform)
+Specifying non-trivial frame transforms can be done like so (for the specific case of the `B`,`N` transform)
 
 ```
 arma::vec::fixed<3> mrp = {0.1,0.2,0.3};
@@ -55,8 +55,21 @@ frame_graph.set_transform_mrp("N","B",mrp);
 frame_graph.set_transform_origin("N","B",origin);
 ```
 
-At this stage, the origin of the `B` frame expressed in the `N` frame is thus `origin`, and the attitude of the `B` frame with respect to the `N` frame is represented by `mrp`
+At this stage, the origin of the `B` frame expressed in the `N` frame is thus `origin`, and the attitude of the `B` frame with respect to the `N` frame is represented by `mrp`. The frame graph can then be used to convert vectors from one frame to the other. 
 
+Here's is the conversion of a vector expressed in the `S` frame, `r_in_S`, into the `L` frame: 
+
+```
+arma::vec::fixed<3> r_in_L = frame_graph.convert(r_in_S,"S","L");
+```
+
+
+This conversion will not conserve the vector's magnitude. However, if the converted vector is a unit vector (aka a direction), then the norm will be conserved if only the rotational component of the conversion is applied. In so many words,
+
+```
+arma::vec::fixed<3> u_in_L = frame_graph.convert(u_in_S,"S","L",true);
+```
+The last argument of `convert` is set to `false` by default.
 
 
 
