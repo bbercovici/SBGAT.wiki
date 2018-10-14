@@ -77,6 +77,7 @@ The last argument of `convert` is set to `false` by default.
 
 `SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. 
 
+### Construction
 The construction of the Polyhedron shape model of the primary KW4 asteroid from an `.obj` shape model can be done like so
 
 ```
@@ -126,7 +127,7 @@ The density is set
 ```
 	pgm_filter -> SetDensity(density);
 ```
-This is were the units ambiguity is resolved. Since the provided shape model is expressed in kilometers, the `SetScaleKiloMeters` will automatically rescale it so as to have its coordinates expressed in meters in the `vtkPolyData`. 
+This is were the units ambiguity is resolved. Since the provided shape model is expressed in kilometers, `SetScaleKiloMeters` will automatically rescale it so as to have its coordinates expressed in meters in the `vtkPolyData`. 
 ```
 	pgm_filter -> SetScaleKiloMeters();// The input shape model has its coordinates expressed in km 
 ```
@@ -134,7 +135,12 @@ The dyads of the polyhedron gravity model are finally constructed and stored.
 ```
 	pgm_filter -> Update();
 ```
-
+### Evaluation
+Once the Polyhedron Gravity Model has been constructed, it can be evaluated at an arbitrary position to obtain the resulting inertial gravity acceleration and/or potential.
+```
+arma::vec::fixed<3>  pos = {3e2,5e2,-2e2};
+arma::vec::fixed<3> pgm_acc = pgm_filter -> GetAcceleration(pos);// expressed in m/s^2
+```
 
 
 
