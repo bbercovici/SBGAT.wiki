@@ -1,4 +1,40 @@
-# Compiler consistency (Mac users)
+# SbgatCore
 
-The same compiler must be used to build SBGAT's dependencies, SBGAT and any program that uses them. 
-If SBGAT was installed with Homebrew and if the `with--gcc` option was used, then make sure to pass `-DUSE_GCC:BOOL=TRUE` flag to `cmake` before building SBGAT's tests or any program that uses it.
+The following proposes a breakdown of the functionalities of SbgatCore
+
+## SBGATRefFrame
+`SBGATRefFrame` is used to represent a reference frame : the conjunction of an origin and a set of three orthogonal vectors defining the orientation of this frame with respect to another. This class is not used on its own, but is wrapped within an instance of `SBGATFrameGraph`. 
+
+In SBGAT, frames are simply identified by their names (ex: "N" , "B", "my_frame"). 
+## SBGATFrameGraph
+
+`SBGATFrameGraph` is used to construct a frame conversion graph. Let us imagine that a given problem features the following frames:
+- "N" : the inertial frame of reference
+- "B":  a body-fixed frame attached to some small-body center-of-mass
+- "L": a frame associated to some local feature on the small body
+- "S" : a spacecraft frame
+
+A typical frame graph would then look something like
+
+```
+            N
+          /   \ 
+         S     B
+                \
+                 L
+
+```
+ 
+## SBGATPolyhedronGravityModel
+## SBGATMassProperties
+## SBGATSrpYorp
+## SBGATSphericalHarmo
+## SBGATObjWriter
+## SBGATObs
+## SBGATObsRadar
+## SBGATObsLightcurve
+## SBGATTrajectory
+
+
+
+# SbgatGui
