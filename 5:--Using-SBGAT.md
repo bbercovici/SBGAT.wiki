@@ -121,19 +121,19 @@ vtkSmartPointer<SBGATPolyhedronGravityModel> pgm_filter = vtkSmartPointer<SBGATP
 ```
 The input port of this filter is connected to the output port of the reader. Again, this could have been replaced with `SetInputData` if a smart pointer to a `vtkPolydata` was readily available
 ```
-	pgm_filter -> SetInputConnection(reader -> GetOutputPort());
+pgm_filter -> SetInputConnection(reader -> GetOutputPort());
 ```
 The density is set
 ```
-	pgm_filter -> SetDensity(density);
+pgm_filter -> SetDensity(density);
 ```
 This is were the units ambiguity is resolved. Since the provided shape model is expressed in kilometers, `SetScaleKiloMeters` will automatically rescale it so as to have its coordinates expressed in meters in the `vtkPolyData`. 
 ```
-	pgm_filter -> SetScaleKiloMeters();// The input shape model has its coordinates expressed in km 
+pgm_filter -> SetScaleKiloMeters();// The input shape model has its coordinates expressed in km 
 ```
 The dyads of the polyhedron gravity model are finally constructed and stored.
 ```
-	pgm_filter -> Update();
+pgm_filter -> Update();
 ```
 ### Evaluation
 Once the Polyhedron Gravity Model has been constructed, it can be evaluated at an arbitrary position to obtain the resulting inertial gravity acceleration and/or potential.
