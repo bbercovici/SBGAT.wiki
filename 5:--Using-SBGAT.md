@@ -9,10 +9,10 @@ In SBGAT, frames are simply identified by their names (ex: "N" , "B", "my_frame"
 ## SBGATFrameGraph
 
 `SBGATFrameGraph` is used to construct a frame conversion graph. Let us imagine that a given problem features the following frames:
-- "N" : the inertial frame of reference
-- "B":  a body-fixed frame attached to some small-body center-of-mass
-- "L": a frame associated to some local feature on the small body
-- "S" : a spacecraft frame
+- `N` : the inertial frame of reference
+- `B`:  a body-fixed frame attached to some small-body center-of-mass
+- `L`: a frame associated to some local feature on the small body
+- `S` : a spacecraft frame
 
 A typical frame graph would then look something like
 
@@ -25,7 +25,7 @@ A typical frame graph would then look something like
 
 ```
 
-Creating such a graph requires 
+Creating such a graph can be achieved through
 ```
         // Creating the frame graph
         SBGATFrameGraph frame_graph;
@@ -42,6 +42,24 @@ Creating such a graph requires
         frame_graph.add_transform("N","S");
         frame_graph.add_transform("B","L");
 ```
+
+Notice the order of the arguments in the `add_transform` method. The first argument refers to the *parent* frame, while the second one denotes the *child* frame. By default, all frame transforms have their origin and their attitude MRP set to `(0,0,0)`. 
+
+Specifying non-trivial frame transforms can be like so (for the specific case of the `B`,`N` transform)
+
+```
+arma::vec::fixed<3> mrp = {0.1,0.2,0.3};
+arma::vec::fixed<3> origin = {-0.1,0.2,-0.3};
+
+frame_graph.set_transform_mrp("N","B",mrp);
+frame_graph.set_transform_origin("N","B",origin);
+```
+
+At this stage, the origin of the `B` frame expressed in the `N` frame is thus `origin`, and the attitude of the `B` frame with respect to the `N` frame is represented by `mrp`
+
+
+
+
 ## SBGATPolyhedronGravityModel
 ## SBGATMassProperties
 ## SBGATSrpYorp
