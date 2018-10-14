@@ -78,7 +78,7 @@ The last argument of `convert` is set to `false` by default.
 `SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. 
 
 ### Construction
-The construction of the Polyhedron shape model of the primary KW4 asteroid from an `.obj` shape model can be done like so
+The construction of the Polyhedron Gravity Model is demonstrated with the primary asteroid from the KW4 system, whose shape model is loaded from an `.obj` file.
 
 ```
         // Reading the shape model from file
