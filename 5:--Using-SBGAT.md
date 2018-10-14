@@ -161,7 +161,15 @@ Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron de
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
 ## SBGATObjWriter
-`SBGATObjWriter` is no less than the exact reproduction of David Doria's [VtkPolydataWriter](http://www.vtkjournal.org/browse/publication/711)
+`SBGATObjWriter` is no less than the exact reproduction of David Doria's [vtkPolydataWriter]. (http://www.vtkjournal.org/browse/publication/711). Its usage is fairly trivial as show below:
+
+```
+vtkSmartPointer<SBGATObjWriter> writer = vtkSmartPointer<SBGATObjWriter>::New();
+writer -> SetInputData(polydata_to_save);
+writer -> SetFileName("saved_polydata.obj");
+writer -> Update();//effectively writes the polydata to the obj file
+```
+
 ## SBGATObs
 ## SBGATObsRadar
 ## SBGATObsLightcurve
