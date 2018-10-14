@@ -161,6 +161,7 @@ Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron de
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
 ## SBGATObjWriter
+`SBGATObjWriter` is no less than the exact reproduction of David Doria's [VtkPolydataWriter](http://www.vtkjournal.org/browse/publication/711)
 ## SBGATObs
 ## SBGATObsRadar
 ## SBGATObsLightcurve
