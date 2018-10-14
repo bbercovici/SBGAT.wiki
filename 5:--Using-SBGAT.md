@@ -57,7 +57,7 @@ frame_graph.set_transform_origin("N","B",origin);
 
 At this stage, the origin of the `B` frame expressed in the `N` frame is thus `origin`, and the attitude of the `B` frame with respect to the `N` frame is represented by `mrp`. The frame graph can then be used to convert vectors from one frame to the other. 
 
-Here's is the conversion of a vector expressed in the `S` frame, `r_in_S`, into the `L` frame: 
+Here is the conversion of a vector expressed in the `S` frame, `r_in_S`, into the `L` frame: 
 
 ```
 arma::vec::fixed<3> r_in_L = frame_graph.convert(r_in_S,"S","L");
