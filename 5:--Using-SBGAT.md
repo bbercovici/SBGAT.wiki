@@ -64,7 +64,7 @@ arma::vec::fixed<3> r_in_L = frame_graph.convert(r_in_S,"S","L");
 ```
 
 
-This conversion will not conserve the vector's magnitude. However, if the converted vector is a unit vector (aka a direction), then the norm will be conserved if only the rotational component of the conversion is applied. In so many words,
+This conversion will not conserve the vector's magnitude. However, if the converted vector is a unit vector (aka a direction), then the norm will be conserved if only the rotational component of the conversion is applied. This can be achieved by setting the last argument of `convert`, `conserve_norm`, to `false`. In so many words,
 
 ```
 arma::vec::fixed<3> u_in_L = frame_graph.convert(u_in_S,"S","L",true);
