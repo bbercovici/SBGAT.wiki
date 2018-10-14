@@ -25,7 +25,7 @@ A typical frame graph would then look something like
 
 ```
 
-Creating such a graph can be achieved through
+We can create this graph through
 ```
         // Creating the frame graph
         SBGATFrameGraph frame_graph;
