@@ -75,7 +75,10 @@ The last argument of `convert` is set to `false` by default.
 
 ## SBGATPolyhedronGravityModel
 
-`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. 
+`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. Analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
+```
+Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron derived and compared with harmonic and mascon gravitation representations of asteroid 4769 Castalia. Celestial Mechanics and Dynamical Astronomy, 65(3), 313–344. https://doi.org/10.1007/BF00053511
+```
 
 ### Construction
 The construction of the Polyhedron Gravity Model is demonstrated with the primary asteroid from the KW4 system, whose shape model is loaded from an `.obj` file.
@@ -153,7 +156,6 @@ pgm_filter -> GetPotentialAcceleration(pos,pgm_pot, pgm_acc);// compute both
 Although the surface gravity acceleration and corresponding gravity potentials & slopes can perfectly be computed manually, using the previously presented methods, a self-contained static method `SBGATPolyhedronGravityModel::ComputeSurfacePGM` is available to greatly facilitate this process. The method's synopsis reads
 
 ```
-
 static void ComputeSurfacePGM(
   vtkSmartPointer<vtkPolyData> selected_shape,
   const std::vector<unsigned int> & queried_elements,
@@ -167,14 +169,6 @@ static void ComputeSurfacePGM(
 ```
 
 
-
-
-
-More analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
-```
-Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron derived and compared with harmonic and mascon gravitation representations of asteroid 4769 Castalia. Celestial Mechanics and Dynamical Astronomy, 65(3), 313–344. https://doi.org/10.1007/BF00053511
-```
- 
 ## SBGATMassProperties
 
 This class can be used to computes the volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
