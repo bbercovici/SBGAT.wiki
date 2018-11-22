@@ -167,7 +167,7 @@ static void ComputeSurfacePGM(
   std::vector<double> & acc_magnitudes,
   std::vector<double> & acc_body_fixed_magnitudes);
 ```
-
+This method will populate the output vectors `slopes`, `potentials`, `acc_magnitudes` and `acc_body_fixed_magnitudes` at the queried surface elements.
 
 ## SBGATMassProperties
 
