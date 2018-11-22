@@ -160,6 +160,22 @@ Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron de
 ```
  
 ## SBGATMassProperties
+
+This class can be used to computes the volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
+```
+vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
+	mass_filter -> SetInputData(my_polydata);
+	mass_filter -> Update();
+        
+        // Evaluates the oriented sum of surface normals, which should evaluate to zero 
+        // if the provided data is closed.
+	assert(mass_filter -> CheckClosed());
+
+	// Getting the center of mass, computed under the assumption of constant density
+	auto com_sbgat = mass_filter -> GetCenterOfMass();
+        ...
+```
+
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
 ## SBGATObjWriter
