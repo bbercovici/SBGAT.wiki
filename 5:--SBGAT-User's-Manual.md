@@ -178,19 +178,34 @@ vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProp
 
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
-`SBGATSphericalHarmo` provides an interface to the algorithms used in the computation and evaluation of the spherical harmonics expension of an exterior gravity field about a constant-density small body.
+`SBGATSphericalHarmo` provides an interface to the algorithms used in the computation and evaluation of the spherical harmonics expension of an exterior gravity field about a constant-density small body. A typical use case is shown below for a polydata representative of a small body of constant density equal to 2000 `kg/m^3`, whose coordinates are expressed in kilometers. The small body's enclosing radius is equal to 1.5 `km`. The coefficients up to degree and order 10 are computed.
 
+```
+vtkSmartPointer<SBGATSphericalHarmo> spherical_harmonics = vtkSmartPointer<SBGATSphericalHarmo>::New();
+spherical_harmonics -> SetInputData(my_polydata);
+spherical_harmonics -> SetDensity(2000);
+spherical_harmonics -> SetScaleKiloMeters();
+spherical_harmonics -> SetReferenceRadius(1.5);
+spherical_harmonics -> IsNormalized(); // can be skipped as normalized coefficients is the default parameter
+spherical_harmonics -> SetDegree(10);
+spherical_harmonics -> Update();
+...
+arma::vec::fixed<3>  pos = {3,5,-2};// coordinates of the query point in kilometers
+arma::vec::fixed<3> sharm_acc = spherical_harmonics -> GetAcceleration(pos);
+...
+```
+Once properly defined, the instance of `SBGATSphericalHarmo` can be saved to a `.json` file storing the computed coefficients along with the rest of the specified inputs.
+```
+// The spherical harmonics are saved to a file
+	spherical_harmonics -> SaveToJson("harmo.json");
 
-
-
-
-
+```
 
 An instance of `SBGATSphericalHarmo` can also be initialized directly from a `.json` file conforming with the format defined in `SBGATSphericalHarmo.hpp`.
 ```
 vtkSmartPointer<SBGATSphericalHarmo> spherical_harmonics_from_file = vtkSmartPointer<SBGATSphericalHarmo>::New();
-	spherical_harmonics_from_file -> LoadFromJson("../gravity_output/harmo.json");
-        // spherical_harmonics_from_file is now ready for use
+spherical_harmonics_from_file -> LoadFromJson("../gravity_output/harmo.json");
+// spherical_harmonics_from_file is now ready for use
 ```
 ## SBGATObjWriter
 `SBGATObjWriter` is no less than the exact reproduction of David Doria's [vtkPolydataWriter](http://www.vtkjournal.org/browse/publication/711). Its usage is fairly trivial as show below:
