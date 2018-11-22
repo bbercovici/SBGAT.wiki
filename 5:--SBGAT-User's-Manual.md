@@ -178,6 +178,20 @@ vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProp
 
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
+`SBGATSphericalHarmo` provides an interface to the algorithms used in the computation and evaluation of the spherical harmonics expension of an exterior gravity field about a constant-density small body.
+
+
+
+
+
+
+
+An instance of `SBGATSphericalHarmo` can also be initialized directly from a `.json` file conforming with the format defined in `SBGATSphericalHarmo.hpp`.
+```
+vtkSmartPointer<SBGATSphericalHarmo> spherical_harmonics_from_file = vtkSmartPointer<SBGATSphericalHarmo>::New();
+	spherical_harmonics_from_file -> LoadFromJson("../gravity_output/harmo.json");
+        // spherical_harmonics_from_file is now ready for use
+```
 ## SBGATObjWriter
 `SBGATObjWriter` is no less than the exact reproduction of David Doria's [vtkPolydataWriter](http://www.vtkjournal.org/browse/publication/711). Its usage is fairly trivial as show below:
 
