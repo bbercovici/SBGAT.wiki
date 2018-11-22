@@ -148,7 +148,23 @@ pgm_filter -> GetPotentialAcceleration(pos,pgm_pot, pgm_acc);// compute both
 > The coordinates of the query point and the gravity acceleration are expressed in whichever frame the shape model came in. Ensuring that the shape model is centered at its center-of-mass and aligned with its principal axes is recommended. `SbgatGui` provides an alignment function that ensures this is the case.
 
 
+### Surface gravity 
 
+Although the surface gravity acceleration and corresponding gravity potentials & slopes can perfectly be computed manually, using the previously presented methods, a self-contained static method `SBGATPolyhedronGravityModel::ComputeSurfacePGM` is available to greatly facilitate this process. The method's synopsis reads
+
+```
+
+static void ComputeSurfacePGM(
+  vtkSmartPointer<vtkPolyData> selected_shape,
+  const std::vector<unsigned int> & queried_elements,
+  bool is_in_meters,
+  double density,
+  const arma::vec::fixed<3> & omega,
+  std::vector<double> & slopes,
+  std::vector<double> & potentials,
+  std::vector<double> & acc_magnitudes,
+  std::vector<double> & acc_body_fixed_magnitudes);
+```
 
 
 
