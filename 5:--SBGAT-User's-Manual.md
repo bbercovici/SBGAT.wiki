@@ -204,7 +204,7 @@ Once properly defined, the instance of `SBGATSphericalHarmo` can be saved to a `
 An instance of `SBGATSphericalHarmo` can also be initialized directly from a `.json` file conforming with the format defined in `SBGATSphericalHarmo.hpp`.
 ```
 vtkSmartPointer<SBGATSphericalHarmo> spherical_harmonics_from_file = vtkSmartPointer<SBGATSphericalHarmo>::New();
-spherical_harmonics_from_file -> LoadFromJson("../gravity_output/harmo.json");
+spherical_harmonics_from_file -> LoadFromJson("harmo.json");
 // spherical_harmonics_from_file is now ready for use
 ```
 ## SBGATObjWriter
