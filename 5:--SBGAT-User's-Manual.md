@@ -139,11 +139,11 @@ The dyads of the polyhedron gravity model are finally constructed and stored.
 pgm_filter -> Update();
 ```
 ### Evaluation
-Once the Polyhedron Gravity Model has been constructed, it can be evaluated at an arbitrary position to obtain the resulting inertial gravity acceleration and/or potential. Notice the use of `GetPotentialAcceleration` to compute both the acceleration and potential together. This method is much faster than a successive call to `GetPotential` and `GetAcceleration`.
+Once the Polyhedron Gravity Model has been constructed, it can be evaluated at an arbitrary position to obtain the resulting inertial gravity acceleration and/or potential. Notice the use of `GetPotentialAcceleration` to compute both the acceleration and potential together. This method is much faster than successive calls to `GetPotential` and `GetAcceleration`. All PGM methods take position arguments expressed in the same units as the corresponding shape model (meters or kilometers).
 ```
-arma::vec::fixed<3>  pos = {3e2,5e2,-2e2};
-arma::vec::fixed<3> pgm_acc = pgm_filter -> GetAcceleration(pos);// acceleration expressed in m/s^2
-double pgm_pot = pgm_filter -> GetPotential(pos);//potential expressed in m^2/s^2
+arma::vec::fixed<3>  pos = {3,5,-2};
+arma::vec::fixed<3> pgm_acc = pgm_filter -> GetAcceleration(pos);// acceleration expressed in km/s^2
+double pgm_pot = pgm_filter -> GetPotential(pos);//potential expressed in km^2/s^2
 pgm_filter -> GetPotentialAcceleration(pos,pgm_pot, pgm_acc);// compute both
 
 ```
