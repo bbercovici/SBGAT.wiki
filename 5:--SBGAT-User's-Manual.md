@@ -167,7 +167,49 @@ static void ComputeSurfacePGM(
   std::vector<double> & acc_magnitudes,
   std::vector<double> & acc_body_fixed_magnitudes);
 ```
-This method will populate the output vectors `slopes`, `potentials`, `acc_magnitudes` and `acc_body_fixed_magnitudes` at the queried surface elements.
+This method will populate the output vectors `slopes`, `potentials`, `acc_magnitudes` and `acc_body_fixed_magnitudes` at the queried surface elements. 
+
+Below is a simple use case demonstrating this method in conjunction with `SBGATPolyhedronGravityModel::SaveSurfacePGM`.
+```
+        // polydata == KW4 BARYCENTERED
+ 
+	std::vector<unsigned int> queried_elements;
+	for (int i = 0; i < polydata -> GetNumberOfCells(); ++i){
+		queried_elements.push_back(i);
+	}
+
+	// Rotation period of KW4
+	arma::vec omega = {0,0,0.0006312};
+
+	std::vector<double> slopes,inertial_potentials,
+	body_fixed_potentials,
+	inertial_acc_magnitudes,
+	body_fixed_acc_magnitudes;
+
+	SBGATPolyhedronGravityModel::ComputeSurfacePGM(polydata,
+		queried_elements,
+		false,
+		KW4_density_in_kg_m3,
+		omega,
+		slopes,
+		inertial_acc_magnitudes,
+		body_fixed_acc_magnitudes,
+		inertial_acc_magnitudes,
+		body_fixed_acc_magnitudes);
+
+
+	SBGATPolyhedronGravityModel::SaveSurfacePGM(polydata,
+		queried_elements,
+		false,
+		KW4_density_in_kg_m3 * KW4_volume_in_m3 ,
+		omega,
+		slopes,
+		inertial_acc_magnitudes,
+		body_fixed_acc_magnitudes,
+		inertial_acc_magnitudes,
+		body_fixed_acc_magnitudes,
+		"surface_pgm.json");
+```
 
 ## SBGATMassProperties
 
