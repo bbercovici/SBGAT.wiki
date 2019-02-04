@@ -40,6 +40,11 @@ sudo make install
 
 [A library of functions enabling one to compute the coefficients of the Fourier decomposition of the force, torque induced by solar insulation over a polyhedral surface.](https://github.com/bbercovici/YORPLib)
 
+
+## • ShapeUQLib 
+
+[Implementation of an analytical shape uncertainty and inertia statistics formulation tailored for small body analyses.](https://github.com/bbercovici/ShapeUQLib)
+
 ## • SHARMLib 
 [A library of functions enabling one to compute and evaluate the spherical harmonics expansion of the exterior gravity field caused by a constant density polyhedron](https://github.com/bbercovici/SHARMLib)
 
