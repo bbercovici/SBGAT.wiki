@@ -115,7 +115,7 @@ vtkSmartPointer<vtkOBJReader> reader = vtkSmartPointer<vtkOBJReader>::New();
 reader -> SetFileName("../input/KW4Alpha.obj");
 reader -> Update(); 
 ```
-This three lines simply create an instance of VTK's `vtkOBJReader` allowing us to parse and load `.obj` files. The `Update()` call is critical and should not be left-out. The output of this filter is effectively an instance of `vtkPolyData`, representing the polyhedron. The creation of this object can be differed through the use of `GetOutputPort`. The object could have been retrieved by calling `reader -> GetOutputData()` instead. Refer to the VTK documentation for more insight on VTK's filters.
+This three lines simply create an instance of VTK's `vtkOBJReader` allowing us to parse and load `.obj` files. The `Update()` call is critical and should not be left-out. The output of this filter is effectively an instance of `vtkSmartPointer<vtkPolyData>`, representing the polyhedron. The creation of this object can be delayed through the use of `GetOutputPort()`. Otherwise, the object could have been directly retrieved by calling `reader -> GetOutputData()` instead. Refer to the VTK documentation for more insight into VTK's filters.
 
 2. Setting the density
 ```
