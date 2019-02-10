@@ -81,11 +81,11 @@ Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron de
 ```
 
 The surface polyhedron gravity model implemented in SBGAT provides static methods to compute the following quantities over a subset of a queried shape model:
-    * gravitational slopes
-    * inertial gravity potentials
-    * body-fixed gravity potentials
-    * inertial gravity acceleration magnitudes
-    * body-fixed gravity acceleration magnitudes
+- gravitational slopes
+- inertial gravity potentials
+- body-fixed gravity potentials
+- inertial gravity acceleration magnitudes
+- body-fixed gravity acceleration magnitudes
 
 ### Construction
 The construction of the Polyhedron Gravity Model is demonstrated with the primary asteroid from the KW4 system, whose shape model is loaded from an `.obj` file.
