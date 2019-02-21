@@ -237,19 +237,19 @@ vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProp
 
 ## SBGATSrpYorp
 ## SBGATSphericalHarmo
-`SBGATSphericalHarmo` provides an interface to the algorithms used in the computation and evaluation of the spherical harmonics expension of an exterior gravity field about a constant-density small body. A typical use case is shown below for a polydata representative of a small body of constant density equal to 2000 `kg/m^3`, whose coordinates are expressed in kilometers. The small body's enclosing radius is equal to 1.5 `km`. The coefficients up to degree and order 10 are computed.
+`SBGATSphericalHarmo` provides an interface to the algorithms used in the computation and evaluation of the spherical harmonics expension of an exterior gravity field about a constant-density small body. A typical use case is shown below for a polydata representative of a small body of constant density equal to 2000 `kg/m^3`, whose coordinates are expressed in kilometers. The small body's enclosing radius is equal to 1500 `m`. The coefficients up to degree and order 10 are computed.
 
 ```
 vtkSmartPointer<SBGATSphericalHarmo> spherical_harmonics = vtkSmartPointer<SBGATSphericalHarmo>::New();
 spherical_harmonics -> SetInputData(my_polydata);
 spherical_harmonics -> SetDensity(2000);
 spherical_harmonics -> SetScaleKiloMeters();
-spherical_harmonics -> SetReferenceRadius(1.5);
+spherical_harmonics -> SetReferenceRadius(1500);
 spherical_harmonics -> IsNormalized(); // can be skipped as normalized coefficients is the default parameter
 spherical_harmonics -> SetDegree(10);
 spherical_harmonics -> Update();
 ...
-arma::vec::fixed<3>  pos = {3,5,-2};// coordinates of the query point in kilometers
+arma::vec::fixed<3>  pos = {3e3,5e3,-2e3};// coordinates of the query point in meters
 arma::vec::fixed<3> sharm_acc = spherical_harmonics -> GetAcceleration(pos);
 ...
 ```
