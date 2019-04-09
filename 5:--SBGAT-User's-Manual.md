@@ -72,10 +72,13 @@ arma::vec::fixed<3> u_in_L = frame_graph.convert(u_in_S,"S","L",true);
 The last argument of `convert` is set to `false` by default.
 
 ## SBGATFilter
+A generic class serving a a shape container and providing a few useful methods
+to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides methods ensuring unit consistency (`SetScaleMeters' and `SetScaleKiloMeters') with the provided shape. 
+
 
 ## SBGATMassProperties
 
-This class provides methods allowing computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
+This class provides methods allowing computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. It inherits from `SBGATFilter'. A typical use case would look like:
 ```
 vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
 	mass_filter -> SetInputData(my_polydata);
@@ -93,7 +96,7 @@ vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProp
 
 ## SBGATPolyhedronGravityModel
 
-`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. *SBGATPolyhedronGravityModel* inherits from *SBGATMassProperties*. Analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
+`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. It inherits from `SBGATMassProperties'. Analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
 ```
 Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron derived and compared with harmonic and mascon gravitation representations of asteroid 4769 Castalia. Celestial Mechanics and Dynamical Astronomy, 65(3), 313–344. https://doi.org/10.1007/BF00053511
 ```
