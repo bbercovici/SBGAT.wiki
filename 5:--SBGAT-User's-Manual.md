@@ -72,6 +72,23 @@ arma::vec::fixed<3> u_in_L = frame_graph.convert(u_in_S,"S","L",true);
 The last argument of `convert` is set to `false` by default.
 
 
+## SBGATMassProperties
+
+This class can be used to computes the volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
+```
+vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
+	mass_filter -> SetInputData(my_polydata);
+	mass_filter -> Update();
+        
+        // Evaluates the oriented sum of surface normals, which should evaluate to zero 
+        // if the provided data is closed.
+	assert(mass_filter -> CheckClosed());
+
+	// Getting the center of mass, computed under the assumption of constant density
+	auto com_sbgat = mass_filter -> GetCenterOfMass();
+        ...
+```
+
 
 ## SBGATPolyhedronGravityModel
 
@@ -216,23 +233,6 @@ Below is a simple use case demonstrating this method in conjunction with `SBGATP
 		inertial_acc_magnitudes,
 		body_fixed_acc_magnitudes,
 		"surface_pgm.json");
-```
-
-## SBGATMassProperties
-
-This class can be used to computes the volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
-```
-vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
-	mass_filter -> SetInputData(my_polydata);
-	mass_filter -> Update();
-        
-        // Evaluates the oriented sum of surface normals, which should evaluate to zero 
-        // if the provided data is closed.
-	assert(mass_filter -> CheckClosed());
-
-	// Getting the center of mass, computed under the assumption of constant density
-	auto com_sbgat = mass_filter -> GetCenterOfMass();
-        ...
 ```
 
 ## SBGATSrpYorp
