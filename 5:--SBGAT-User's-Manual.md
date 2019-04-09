@@ -73,12 +73,12 @@ The last argument of `convert` is set to `false` by default.
 
 ## SBGATFilter
 A generic class serving a a shape container and providing a few useful methods
-to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides methods ensuring unit consistency (`SetScaleMeters' and `SetScaleKiloMeters') with the provided shape. 
+to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides methods ensuring unit consistency (`SetScaleMeters` and `SetScaleKiloMeters`) with the provided shape. 
 
 
 ## SBGATMassProperties
 
-This class provides methods allowing computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. It inherits from `SBGATFilter'. A typical use case would look like:
+This class provides methods allowing computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. It inherits from `SBGATFilter`. A typical use case would look like:
 ```
 vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
 	mass_filter -> SetInputData(my_polydata);
