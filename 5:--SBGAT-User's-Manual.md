@@ -73,7 +73,7 @@ The last argument of `convert` is set to `false` by default.
 
 ## SBGATFilter
 A generic class serving a a shape container and providing a few useful methods
-to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides unit consistency method  (`SetScaleMeters` and `SetScaleKiloMeters`) that must be called prior to calling `Update` so as to ensure consistency with the provided shape.
+to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides unit consistency method  (`SetScaleMeters` and `SetScaleKiloMeters`) that must be called prior to calling `Update` so as to ensure consistency with the provided shape. By default, it is expected that the provided shape will have its coordinates expressed in meters.
 
 
 ## SBGATMassProperties
