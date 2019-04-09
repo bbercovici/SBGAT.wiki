@@ -71,10 +71,11 @@ arma::vec::fixed<3> u_in_L = frame_graph.convert(u_in_S,"S","L",true);
 ```
 The last argument of `convert` is set to `false` by default.
 
+## SBGATFilter
 
 ## SBGATMassProperties
 
-This class provides an interface to the computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
+This class provides methods allowing computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
 ```
 vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
 	mass_filter -> SetInputData(my_polydata);
@@ -277,6 +278,13 @@ writer -> SetInputData(polydata_to_save);
 writer -> SetFileName("saved_polydata.obj");
 writer -> Update();//effectively writes the polydata to the obj file
 ```
+
+## SBGATFilterUQ
+
+## SBGATMassPropertiesUQ
+
+## SBGATPolyhedronGravityModelUQ
+
 
 ## SBGATObs
 ## SBGATObsRadar
