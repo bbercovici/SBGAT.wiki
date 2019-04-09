@@ -73,7 +73,7 @@ The last argument of `convert` is set to `false` by default.
 
 ## SBGATFilter
 A generic class serving a a shape container and providing a few useful methods
-to access the shape's underlying facets, vertices and edges. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides unit consistency method  (`SetScaleMeters` and `SetScaleKiloMeters`) that must be called prior to calling `Update` so as to ensure consistency with the provided shape. By default, it is expected that the provided shape will have its coordinates expressed in meters.
+to access the shape's underlying facets, vertices and edges, inheriting from vtk's `vtkPolyDataAlgorithm`. After being instantiated,`SBGATFilter` objects store the vertices coordinates and the connectivity table of the input vtkPolyData. This data duplication allows for much quicker access to the underlying coordinates than using the vtkPolyData access methods. Besides providing accessors to the shape, this class provides unit consistency method  (`SetScaleMeters` and `SetScaleKiloMeters`) that must be called prior to calling `Update` so as to ensure consistency with the provided shape. By default, it is expected that the provided shape will have its coordinates expressed in meters.
 
 
 ## SBGATMassProperties
@@ -283,8 +283,83 @@ writer -> Update();//effectively writes the polydata to the obj file
 ```
 
 ## SBGATFilterUQ
+Virtual class serving as the base of dedicated uncertainty quantification classes in SBGAT. This class provides setters/getters to the considered shape's covariance matrix, enabling global or local uncertainty regions to be created. It also provides a set of IO methods for saving and/or loading the covariance matrix to a text file/JSON file (non-zero partitions of the covariance only). 
 
 ## SBGATMassPropertiesUQ
+
+Evaluate the formal uncertainty in the volume, center of mass, inertia tensor parametrization
+from a topologically-closed, constant density polyhedron. Inherits from `SBGATFilterUQ`. A typical use case is provided below:
+
+```
+// Reading shape model
+	vtkSmartPointer<vtkOBJReader> reader = vtkSmartPointer<vtkOBJReader>::New();
+	reader -> SetFileName(PATH_SHAPE.c_str());
+	reader -> Update(); 
+
+	// An instance of SBGATMassProperties is created to evaluate the mass properties
+	// of the considered shape
+	vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
+	mass_filter -> SetInputConnection(reader -> GetOutputPort());
+	mass_filter -> SetDensity(DENSITY);
+
+	// Sets the scaling factor of the input shape
+	if(UNIT_IN_METERS){
+		mass_filter -> SetScaleMeters();
+	} else{
+		mass_filter -> SetScaleKiloMeters();
+	}
+
+	// Computes the volume, center-of-mass,...
+	mass_filter -> Update();
+
+	// An instance of SBGATMassPropertiesUQ is created to perform
+	// uncertainty quantification in the inertias of the considered shape
+	SBGATMassPropertiesUQ mass_uq;
+
+	// The SBGATMassPropertiesUQ is provided with the reference inertias
+	mass_uq.SetModel(mass_filter);
+
+	// Populate the shape vertices covariance
+	mass_uq.ComputeVerticesCovarianceGlobal(ERROR_STANDARD_DEV,CORRELATION_DISTANCE);
+	
+	// Regularizing the covariance
+	int regularized_eigen_values = mass_uq.RegularizeCovariance();
+
+	std::cout << regularized_eigen_values << " eigenvalues were regularized\n";
+	
+	arma::mat C_CC = mass_uq.GetCovarianceSquareRoot();
+	arma::mat P_CC = mass_uq.GetVerticesCovariance();
+	std::cout << "Maximum absolute error in covariance square root: " << arma::abs(P_CC - C_CC * C_CC.t()).max() << std::endl;
+	
+	std::cout << "Saving shape covariance ...\n";
+	P_CC.save(OUTPUT_DIR + "full_covariance.txt",arma::raw_ascii);
+
+	// Saving baseline slices
+	mass_uq.TakeAndSaveSlice(0,OUTPUT_DIR + "baseline_slice_x.txt",1e-6);
+	mass_uq.TakeAndSaveSlice(1,OUTPUT_DIR + "baseline_slice_y.txt",1e-6);
+	mass_uq.TakeAndSaveSlice(2,OUTPUT_DIR + "baseline_slice_z.txt",1e-6);
+
+
+
+	// The analytical uncertainties are computed
+	auto start = std::chrono::system_clock::now();
+	mass_uq.PrecomputeMassPropertiesPartials();
+	const arma::mat & partialIPartialC = mass_uq.GetPartialIPartialC();
+	const arma::mat & partialComPartialC = mass_uq.GetPartialComPartialC();
+	const arma::rowvec & partialVolumePartialC = mass_uq.GetPartialVolumePartialC();
+	double sigma_vol = std::sqrt(arma::dot(partialVolumePartialC.t(),P_CC * partialVolumePartialC.t()));
+	arma::mat cov_com = partialComPartialC * P_CC * partialComPartialC.t();
+	arma::mat cov_I = partialIPartialC * P_CC * partialIPartialC.t();
+
+	std::cout << "Standard deviation on volume (m^3): " << sigma_vol << " \n";
+	cov_com.print("Covariance in center-of-mass (m^4): ");
+	cov_I.print("Covariance in unit-density inertia tensor (m^10): ");
+
+	auto end = std::chrono::system_clock::now();
+	std::chrono::duration<double> elapsed_seconds = end - start;
+	std::cout << "Time elapsed computing analytical uncertainties: " << elapsed_seconds.count() << " s" << std::endl;
+```
+
 
 ## SBGATPolyhedronGravityModelUQ
 
