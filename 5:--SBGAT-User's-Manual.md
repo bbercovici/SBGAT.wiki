@@ -362,7 +362,95 @@ from a topologically-closed, constant density polyhedron. Inherits from `SBGATFi
 
 
 ## SBGATPolyhedronGravityModelUQ
+This class can be used to compute the gravity potential variance, acceleration covariance deriving from the  constant density polyhedron gravity model assuming that the underlying shape vertices are outcomes of a Gaussian distribution of known mean and covariance. A typical example is shown below:
 
+```
+// Reading
+	vtkSmartPointer<vtkOBJReader> reader = vtkSmartPointer<vtkOBJReader>::New();
+	reader -> SetFileName(PATH_SHAPE.c_str());
+	reader -> Update(); 
+
+	// An instance of SBGATPolyhedronGravityModel is created to evaluate the PGM of 
+	// the considered polytdata
+	vtkSmartPointer<SBGATPolyhedronGravityModel> pgm_filter = vtkSmartPointer<SBGATPolyhedronGravityModel>::New();
+	pgm_filter -> SetInputConnection(reader -> GetOutputPort());
+	pgm_filter -> SetDensity(DENSITY);
+
+	
+	if(UNIT_IN_METERS){
+		pgm_filter -> SetScaleMeters();
+	} else{
+		pgm_filter -> SetScaleKiloMeters();
+	}
+
+	std::cout << "Building pgm ...\n";
+	pgm_filter -> Update();
+
+	// An instance of SBGATPolyhedronGravityModelUQ is created to perform
+	// uncertainty quantification from the PGM associated to the shape
+	SBGATPolyhedronGravityModelUQ pgm_uq;
+	pgm_uq.SetModel(pgm_filter);
+	pgm_uq.PrecomputeMassPropertiesPartials();
+	std::cout << "Populating shape covariance ...\n";
+
+	// Populate the shape vertices covariance
+	pgm_uq.ComputeVerticesCovarianceGlobal(ERROR_STANDARD_DEV,CORRELATION_DISTANCE);
+	// Regularizing the covariance
+	int regularized_eigen_values = pgm_uq.RegularizeCovariance();
+
+	std::cout << regularized_eigen_values << " eigenvalues were regularized\n";
+
+	std::cout << "Saving non-zero partition of shape covariance ...\n";
+
+	// Save the covariance
+	pgm_uq.SaveNonZeroVerticesCovariance(OUTPUT_DIR + "shape_covariance.json");
+
+	// Saving baseline slices
+	pgm_uq.TakeAndSaveSlice(0,OUTPUT_DIR + "baseline_slice_x.txt",0);
+	pgm_uq.TakeAndSaveSlice(1,OUTPUT_DIR + "baseline_slice_y.txt",0);
+	pgm_uq.TakeAndSaveSlice(2,OUTPUT_DIR + "baseline_slice_z.txt",0);
+        
+        // Positions where to evaluate the uncertainty model
+	std::vector<arma::vec::fixed<3> > all_positions = {
+		arma::vec::fixed<3>({300,0,0}),
+		arma::vec::fixed<3>({400,0,0}),
+		arma::vec::fixed<3>({500,0,0}),
+		arma::vec::fixed<3>({-300,0,0}),
+		arma::vec::fixed<3>({-400,0,0}),
+		arma::vec::fixed<3>({-500,0,0}),
+		arma::vec::fixed<3>({0,300,0}),
+		arma::vec::fixed<3>({0,400,0}),
+		arma::vec::fixed<3>({0,500,0}),
+		arma::vec::fixed<3>({0,-300,0}),
+		arma::vec::fixed<3>({0,-400,0}),
+		arma::vec::fixed<3>({0,-500,0}),
+		arma::vec::fixed<3>({0,0,300}),
+		arma::vec::fixed<3>({0,0,400}),
+		arma::vec::fixed<3>({0,0,500}),
+		arma::vec::fixed<3>({0,0,-300}),
+		arma::vec::fixed<3>({0,0,-400}),
+		arma::vec::fixed<3>({0,0,-500}),
+	};
+
+
+	// Analytical UQ
+
+	std::vector<arma::mat::fixed<3,3> > analytical_covariances_acc(all_positions.size());
+	std::vector<double> analytical_variances_pot(all_positions.size());
+
+	std::cout << "Computing analytical uncertainties ... ";
+	auto start = std::chrono::system_clock::now();
+	#pragma omp parallel for
+	for (int e = 0; e < all_positions.size(); ++e){
+		analytical_variances_pot[e] = pgm_uq.GetVariancePotential(all_positions[e],HOLD_MASS_CONSTANT);
+		analytical_covariances_acc[e] = pgm_uq.GetCovarianceAcceleration(all_positions[e],HOLD_MASS_CONSTANT);
+	}
+	auto end = std::chrono::system_clock::now();
+
+	std::chrono::duration<double> elapsed_seconds = end-start;
+	std::cout << "Done computing analytical uncertainties in " << elapsed_seconds.count() << " s\n";
+
+```
 
 ## SBGATObs
 ## SBGATObsRadar
