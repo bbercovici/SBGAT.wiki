@@ -74,7 +74,7 @@ The last argument of `convert` is set to `false` by default.
 
 ## SBGATMassProperties
 
-This class can be used to computes the volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
+This class provides an interface to the computation of volume, area, shape index, center of mass, inertia tensor and principal axes of a polyhedral mesh of constant density. A typical use case would look like:
 ```
 vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProperties>::New();
 	mass_filter -> SetInputData(my_polydata);
@@ -92,10 +92,12 @@ vtkSmartPointer<SBGATMassProperties> mass_filter = vtkSmartPointer<SBGATMassProp
 
 ## SBGATPolyhedronGravityModel
 
-`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. Analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
+`SBGATPolyhedronGravityModel` is a module of SBGAT allowing the construction and evaluation of a constant-density Polyhedron Gravity Model. *SBGATPolyhedronGravityModel* inherits from *SBGATMassProperties*. Analytical insight into the foundations of this gravity model can be found in Werner and Scheeres' seminal paper 
 ```
 Werner, R. A., & Scheeres, D. J. (1997). Exterior gravitation of a polyhedron derived and compared with harmonic and mascon gravitation representations of asteroid 4769 Castalia. Celestial Mechanics and Dynamical Astronomy, 65(3), 313–344. https://doi.org/10.1007/BF00053511
 ```
+
+
 
 The surface polyhedron gravity model implemented in SBGAT provides static methods to compute the following quantities over a subset of a queried shape model:
 - gravitational slopes
@@ -105,7 +107,7 @@ The surface polyhedron gravity model implemented in SBGAT provides static method
 - body-fixed gravity acceleration magnitudes
 
 ### Construction
-The construction of the Polyhedron Gravity Model is demonstrated with the primary asteroid from the KW4 system, whose shape model is loaded from an `.obj` file.
+The construction of the Polyhedron Gravity Model follows the same steps as in `SBGATMassProperties`:
 
 ```
         // Reading the shape model from file
